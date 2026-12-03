@@ -1,0 +1,146 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>时事通信国际新闻 RSS</title>
+    <link>https://raw.githubusercontent.com/alcaid77/jiji-international-rss/refs/heads/main/feed.xml</link>
+    <description>时事通信（時事ドットコム）国际新闻栏目</description>
+    <atom:link href="https://raw.githubusercontent.com/alcaid77/jiji-international-rss/refs/heads/main/feed.xml" rel="self"/>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>python-feedgen</generator>
+    <language>ja</language>
+    <lastBuildDate>Thu, 03 Dec 2026 10:57:35 +0000</lastBuildDate>
+    <item>
+      <title>頼総統再選出馬へ弾み 与党首長倍増、野党は内紛―台湾地方選</title>
+      <link>https://www.jiji.com/jc/article?k=2026112900305&amp;g=int&amp;p=20261129ax02S&amp;rel=pv</link>
+      <description>頼総統再選出馬へ弾み 与党首長倍増、野党は内紛―台湾地方選</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026112900305&amp;g=int&amp;p=20261129ax02S&amp;rel=pv</guid>
+      <pubDate>Sun, 29 Nov 2026 22:06:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ロシア、日本のメディアを警告 拘束の北海道新聞記者は「目的外の活動」</title>
+      <link>https://www.jiji.com/jc/article?k=2026120300168&amp;g=int</link>
+      <description>ロシア外務省のザハロワ情報局長は２日の記者会見で、ロシア当局に拘束された北海道新聞の今井裕紀記者について「申請した目的に反する活動に従事していた」と主張した。日本メディアには、記者の身分と相いれない活動を控えるよう警告した。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120300168&amp;g=int</guid>
+      <pubDate>Wed, 02 Dec 2026 21:37:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ノーベル賞委員長を事実上解任 「内紛」影響か―ノルウェー与党</title>
+      <link>https://www.jiji.com/jc/article?k=2026120300205&amp;g=int</link>
+      <description>【ロンドン時事】ノルウェーの与党労働党は２日、ノーベル平和賞を授与する同国ノーベル賞委員会のフリードネス委員長を再任しないと決定した。事実上の解任で、報道によると、２期目を目指す現職委員長の非再任は初めて。与党内の「内紛」が影響したとの見方もある。５人で構成される委員会の新たな委員には神学者のシュトゥルラ・スタールセット氏が指名された。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120300205&amp;g=int</guid>
+      <pubDate>Wed, 02 Dec 2026 22:33:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ロシア攻撃で２４人死亡 独英外交拠点も被害―ウクライナ</title>
+      <link>https://www.jiji.com/jc/article?k=2026120300206&amp;g=int</link>
+      <description>【ベルリン時事】ウクライナで２日、首都キーウなどがロシアの攻撃を受け、２４人が死亡した。政府が発表した。キーウ中心部にあるドイツ大使館前にもドローンが落下し、建物が損傷。向かいにある国立歌劇場は大きな被害を受け、楽団関係者によると、所属するコントラバス奏者が死亡した。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120300206&amp;g=int</guid>
+      <pubDate>Thu, 03 Dec 2026 01:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>トランプ氏、国防長官交代検討か 後任候補にＣＩＡ長官ら―米報道</title>
+      <link>https://www.jiji.com/jc/article?k=2026120300400&amp;g=int</link>
+      <description>【ワシントン時事】米紙ワシントン・ポスト（電子版）は２日、トランプ大統領が１１月下旬の感謝祭の休暇中、ヘグセス国防長官の交代の是非について側近らに相談したと報じた。後任候補にラトクリフ中央情報局（ＣＩＡ）長官らの名前が浮上している。同紙は「国防長官の議会での不評が、残り２年の政権運営の障害になりかねないと認識している表れだ」と指摘した。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120300400&amp;g=int</guid>
+      <pubDate>Thu, 03 Dec 2026 01:56:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>フアン氏証言と矛盾 スパイ疑惑でエヌビディア幹部聴取―米下院</title>
+      <link>https://www.jiji.com/jc/article?k=2026120300293&amp;g=int</link>
+      <description>【ワシントン時事】米下院外交委員会などは２日、半導体大手エヌビディア法務部門トップのティム・テター上級副社長を非公開で聴取した。半導体輸出などの規制順守を担う責任者に中国への密輸疑惑を追及した。マスト委員長は記者団に、ジェンスン・フアン最高経営責任者（ＣＥＯ）の証言と完全に矛盾していたと強調した。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120300293&amp;g=int</guid>
+      <pubDate>Thu, 03 Dec 2026 02:46:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>土石流犠牲者５３００人超に 不明者を死亡認定、日本人含まれず―ネパール</title>
+      <link>https://www.jiji.com/jc/article?k=2026120300367&amp;g=int</link>
+      <description>【ニューデリー時事】ネパール政府は２日、８月の土石流災害を受けた国内の行方不明者のうち、外国籍６２３人を含む３９１５人を死亡認定したと正式発表した。消息を絶った大阪の日本人家族５人は含まれていない。犠牲者は１４６４人から５３００人超となった。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120300367&amp;g=int</guid>
+      <pubDate>Thu, 03 Dec 2026 03:34:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>尹前大統領妻の懲役５年確定 人事巡りあっせん収財―韓国最高裁</title>
+      <link>https://www.jiji.com/jc/article?k=2026120300636&amp;g=int</link>
+      <description>【ソウル時事】韓国最高裁は３日、企業関係者や検事などから高級品を受け取り人事などの請託を受けたとして、あっせん収財罪に問われた尹錫悦前大統領の妻の金建希被告について、被告側、特別検察官側双方の上告を棄却した。二審判決の懲役５年が確定した。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120300636&amp;g=int</guid>
+      <pubDate>Thu, 03 Dec 2026 05:20:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>パプア独立運動巡り１１人死亡 インドネシア、暴力相次ぐ</title>
+      <link>https://www.jiji.com/jc/article?k=2026120300637&amp;g=int</link>
+      <description>【ジャカルタ時事】インドネシアメディアは３日、東部パプア地域を巡るデモや暴動で計１１人が死亡したと伝えた。パプアの独立運動記念日とされる１日のデモで学生が死亡したことが、暴力の連鎖につながったもようだ。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120300637&amp;g=int</guid>
+      <pubDate>Thu, 03 Dec 2026 05:21:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>パプア独立運動巡り１１人死亡 インドネシア、暴力相次ぐ</title>
+      <link>https://www.jiji.com/jc/article?k=2026120300637&amp;g=int&amp;p=20261203ax04S&amp;rel=pv</link>
+      <description>パプア独立運動巡り１１人死亡 インドネシア、暴力相次ぐ</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120300637&amp;g=int&amp;p=20261203ax04S&amp;rel=pv</guid>
+      <pubDate>Thu, 03 Dec 2026 05:21:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>英国は「ＥＵ再加盟を」 経済に大惨事―スコットランド閣外相</title>
+      <link>https://www.jiji.com/jc/article?k=2026120300145&amp;g=int</link>
+      <description>【ロンドン時事】英北部スコットランド自治政府のスティーブン・ゲシンズ閣外相（欧州・対外問題・エネルギー担当）は２日までに時事通信のインタビューに応じ、英国の欧州連合（ＥＵ）離脱は「経済に大惨事」をもたらしたと指摘。その上で「ＥＵに再加盟するべきだ」と訴えた。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120300145&amp;g=int</guid>
+      <pubDate>Thu, 03 Dec 2026 05:31:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>輸出規制順守が不可欠 エヌビディアＣＥＯ、米上院で主張へ</title>
+      <link>https://www.jiji.com/jc/article?k=2026120300505&amp;g=int</link>
+      <description>【ワシントン時事】米半導体大手エヌビディアのジェンスン・フアン最高経営責任者（ＣＥＯ）は３日の上院銀行委員会での公聴会で、輸出規制の順守は国家安全保障のために不可欠だと主張する。中国のスパイとされるアリス・フアン氏が幹部を務めたシンガポールのメガスピード社が、半導体を中国に迂回（うかい）輸出しているとは考えていなかったと再び証言する。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120300505&amp;g=int</guid>
+      <pubDate>Thu, 03 Dec 2026 05:38:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ＩＭＦ・世銀首脳招かず トランプ米政権、Ｇ２０サミットで異例対応―報道</title>
+      <link>https://www.jiji.com/jc/article?k=2026120300686&amp;g=int</link>
+      <description>【ワシントン時事】トランプ米政権が、米南部フロリダ州マイアミで１４、１５両日に開く２０カ国・地域首脳会議（Ｇ２０サミット）に、国際通貨基金（ＩＭＦ）と世界銀行の首脳を招待しない異例の対応に出ている。米ブルームバーグ通信が２日報じた。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120300686&amp;g=int</guid>
+      <pubDate>Thu, 03 Dec 2026 06:29:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>銃殺刑執行を容認 ０９年の基地乱射事件―米控訴裁</title>
+      <link>https://www.jiji.com/jc/article?k=2026120300738&amp;g=int</link>
+      <description>【ワシントン時事】米西部コロラド州の連邦控訴裁は２日、２００９年の陸軍基地乱射事件で死刑判決を受けた元軍医のニダル・マリク・ハサン死刑囚（５６）の銃殺刑執行を軍に認める判断を下した。米メディアが報じた。中西部カンザス州連邦地裁は１１月３０日、ハサン死刑囚の異議申し立ての手続きを行うために執行延期を命じていた。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120300738&amp;g=int</guid>
+      <pubDate>Thu, 03 Dec 2026 06:43:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>金正恩氏、訪中日程を終了 中国外務省</title>
+      <link>https://www.jiji.com/jc/article?k=2026120300794&amp;g=int</link>
+      <description>【北京時事】中国外務省は３日、北朝鮮の金正恩朝鮮労働党総書記が訪中日程を終えたと明らかにした。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120300794&amp;g=int</guid>
+      <pubDate>Thu, 03 Dec 2026 07:25:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>チリの地上絵に侵入、ランナー１４人逮捕 フランス人選手、国外退去に―映像公開で非難</title>
+      <link>https://www.jiji.com/jc/article?k=2026120301081&amp;g=int</link>
+      <description>【サンティアゴＡＦＰ時事】南米チリ北部に広がるアタカマ砂漠で１１月２８日、長距離耐久レースに参加したフランス人ランナー１４人が貴重な地上絵がある遺跡保護区に侵入し、「物理的損害を与えた」として逮捕された。チリの裁判所は今月２日、選手らに罰金計５０００万ペソ（約７９０万円）を科し、謝罪と国外退去を命じた。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120301081&amp;g=int</guid>
+      <pubDate>Thu, 03 Dec 2026 08:21:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>再生数世界一はバッド・バニーさん 年１９５億回超―音楽配信大手</title>
+      <link>https://www.jiji.com/jc/article?k=2026120302907&amp;g=int</link>
+      <description>【ニューヨークＡＦＰ時事】音楽配信サービス大手スポティファイは２日、今年世界で最も楽曲が再生されたアーティストは米領プエルトリコ出身の歌手バッド・バニーさん（３２）だったと発表した。再生数は１９５億回を突破。首位獲得は２０２０年以降５回目となった。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120302907&amp;g=int</guid>
+      <pubDate>Thu, 03 Dec 2026 09:15:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>金正恩氏、訪中日程終える 天津で都市計画視察―北朝鮮</title>
+      <link>https://www.jiji.com/jc/article?k=2026120300160&amp;g=int</link>
+      <description>【北京、ソウル時事】北朝鮮の金正恩朝鮮労働党総書記は３日、訪中日程を終えた。中国外務省が明らかにした。正恩氏は２、３両日、天津市内を視察。その後、専用列車で帰国の途に就いたとみられる。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120300160&amp;g=int</guid>
+      <pubDate>Thu, 03 Dec 2026 09:51:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>中国軍機が東シナ海巡視 異例「日本の挑発に対応」</title>
+      <link>https://www.jiji.com/jc/article?k=2026120300163&amp;g=int</link>
+      <description>【北京時事】中国軍の東部戦区は２日、東シナ海上空で軍用機による戦闘準備パトロールを最近行ったとの報道官談話を発表した。「日本による一連の権利侵害と挑発活動への必要な対応だ」と短く説明したが、具体的な実施日や、日本側の何を問題視したのかなどは不明。中国外務省は３日、日本に申し入れをしたことを明らかにした。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120300163&amp;g=int</guid>
+      <pubDate>Thu, 03 Dec 2026 10:22:00 +0000</pubDate>
+    </item>
+  </channel>
+</rss>
