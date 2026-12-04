@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 02:09:13 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:09:08 +0000</lastBuildDate>
     <item>
       <title>ロシア、日本のメディアを警告 拘束の北海道新聞記者は「目的外の活動」</title>
       <link>https://www.jiji.com/jc/article?k=2026120300168&amp;g=int</link>
@@ -50,13 +50,6 @@
       <description>【ワシントン時事】米紙ワシントン・ポスト（電子版）は２日、トランプ大統領が１１月下旬の感謝祭の休暇中、ヘグセス国防長官の交代の是非について側近らに相談したと報じた。後任候補にラトクリフ中央情報局（ＣＩＡ）長官らの名前が浮上している。同紙は「国防長官の議会での不評が、残り２年の政権運営の障害になりかねないと認識している表れだ」と指摘した。</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120300400&amp;g=int</guid>
       <pubDate>Thu, 03 Dec 2026 14:16:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ロシア人記者、米首都で拘束される 外務省が解放要求、「相互主義」対抗も示唆</title>
-      <link>https://www.jiji.com/jc/article?k=2026120403624&amp;g=int</link>
-      <description>在米ロシア大使館は２日、ロシア政府系テレビ「第１チャンネル」のミハイル・アキンチェンコ記者がワシントンで国土安全保障省の職員に拘束されたと発表した。ロシア外務省のザハロワ情報局長は３日、即時解放しなければ「相互主義」に基づき対応すると述べ、対抗措置を示唆した。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120403624&amp;g=int</guid>
-      <pubDate>Thu, 03 Dec 2026 21:39:00 +0000</pubDate>
     </item>
     <item>
       <title>ロシア国境警備隊が撤収へ パシニャン首相、プーチン氏と合意―アルメニア</title>
@@ -129,11 +122,18 @@
       <pubDate>Fri, 04 Dec 2026 00:36:00 +0000</pubDate>
     </item>
     <item>
-      <title>エヌビディア半導体、ＰＣで密輸 フアンＣＥＯが証言―米上院公聴会</title>
+      <title>エヌビディア半導体、ＰＣ搭載で密輸 フアンＣＥＯ「供給網の過程で流出」、スパイ絡みは否定―米公聴会</title>
       <link>https://www.jiji.com/jc/article?k=2026120403591&amp;g=int</link>
       <description>【ワシントン時事】米半導体大手エヌビディアのフアン最高経営責任者（ＣＥＯ）は３日の上院銀行委員会での公聴会で、「残念ながら当社の半導体を搭載したコンピューター（ＰＣ）が密輸されている」と述べた。「供給網の過程で半導体が流出している」と主張したが、スパイ疑惑に絡んだ中国への流出は否定した。</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120403591&amp;g=int</guid>
       <pubDate>Fri, 04 Dec 2026 01:46:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>米国土安保省、ロシア人記者を逮捕 国外追放へ、ロは対抗措置示唆</title>
+      <link>https://www.jiji.com/jc/article?k=2026120403624&amp;g=int</link>
+      <description>【ワシントン時事】米国土安全保障省は３日、連邦捜査局（ＦＢＩ）と協力し、首都ワシントン近郊で２日にロシア政府系テレビ「第１チャンネル」のミハイル・アキンチェンコ記者を逮捕したと明らかにした。同省によれば、第１チャンネルは米国の制裁対象で、米当局の許可なく同社から資金を受け取った米国在住者は国際緊急経済権限法（ＩＥＥＰＡ）違反の罪に問われる。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120403624&amp;g=int</guid>
+      <pubDate>Fri, 04 Dec 2026 02:11:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
