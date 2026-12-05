@@ -8,14 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 04:59:22 +0000</lastBuildDate>
-    <item>
-      <title>ノーベル賞委員長を事実上解任 「内紛」影響か―ノルウェー与党</title>
-      <link>https://www.jiji.com/jc/article?k=2026120300205&amp;g=int</link>
-      <description>【ロンドン時事】ノルウェーの与党労働党は２日、ノーベル平和賞を授与する同国ノーベル賞委員会のフリードネス委員長を再任しないと決定した。事実上の解任で、報道によると、２期目を目指す現職委員長の非再任は初めて。与党内の「内紛」が影響したとの見方もある。５人で構成される委員会の新たな委員には神学者のシュトゥルラ・スタールセット氏が指名された。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120300205&amp;g=int</guid>
-      <pubDate>Wed, 02 Dec 2026 22:33:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sat, 05 Dec 2026 08:49:13 +0000</lastBuildDate>
     <item>
       <title>パプア独立運動巡り１１人死亡 インドネシア、暴力相次ぐ</title>
       <link>https://www.jiji.com/jc/article?k=2026120300637&amp;g=int&amp;p=20261203ax04S&amp;rel=pv</link>
@@ -50,55 +43,6 @@
       <description>【ワシントン時事】米半導体大手エヌビディアが先端品の販売を停止した後も、ジェンスン・フアン最高経営責任者（ＣＥＯ）はスパイと疑われる女性と不倫関係を続けていた。３日の上院公聴会で、相手のアリス・フアン氏が幹部を務めたシンガポールのメガスピード社による半導体の中国への不正輸出はなかったと証言。だが、フアン氏の疑惑追及で、議会では対中規制強化の動きに弾みがついている。</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120404267&amp;g=int</guid>
       <pubDate>Fri, 04 Dec 2026 12:37:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ボルトン元補佐官に禁錮６月 機密情報を不法保持―米地裁</title>
-      <link>https://www.jiji.com/jc/article?k=2026120500130&amp;g=int</link>
-      <description>【ワシントン時事】米東部メリーランド州の連邦地裁は４日、機密情報を不適切に扱った罪に問われたボルトン元大統領補佐官（国家安全保障担当）に、禁錮６月を言い渡した。罰金２２５万ドル（約３億６０００万円）も科される。米メディアが報じた。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120500130&amp;g=int</guid>
-      <pubDate>Fri, 04 Dec 2026 22:02:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ＮＹ株続落、３９６ドル安 ＡＩ関連銘柄売られる</title>
-      <link>https://www.jiji.com/jc/article?k=2026120500173&amp;g=int</link>
-      <description>【ニューヨーク時事】週末４日のニューヨーク株式相場は、米半導体大手エヌビディアなど人工知能（ＡＩ）関連銘柄が売られ、続落した。優良株で構成するダウ工業株３０種平均は前日終値比３９６．０８ドル安の５万０７６０．７９ドルで終了。ハイテク株中心のナスダック総合指数は５８６．２４ポイント安の２万４１８６．７８で引けた。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120500173&amp;g=int</guid>
-      <pubDate>Fri, 04 Dec 2026 22:25:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>核禁条約、再検討会議が閉幕 核抑止は「誤った概念」宣言採択</title>
-      <link>https://www.jiji.com/jc/article?k=2026120500214&amp;g=int</link>
-      <description>【ニューヨーク時事】米ニューヨークの国連本部で開催された核兵器禁止条約の初めての再検討会議は４日、「深刻化する核の脅威に立ち向かう揺るぎない関与」を再確認する宣言を採択し、閉幕した。核抑止について「受け入れ難い核リスクを生み出し、全ての人の生存を脅かす誤った概念」と異議を唱えた。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120500214&amp;g=int</guid>
-      <pubDate>Fri, 04 Dec 2026 22:49:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ケネディ・センター閉鎖容認 改修計画前進、トランプ氏歓迎―米地裁</title>
-      <link>https://www.jiji.com/jc/article?k=2026120500228&amp;g=int</link>
-      <description>【ワシントン時事】米首都ワシントンの連邦地裁は４日、総合文化施設「ジョン・Ｆ・ケネディ舞台芸術センター」について、大規模改修のために２年間閉鎖することを容認する判断を示した。トランプ大統領が改修計画を推進しており、ＳＮＳで「大きな勝利だ。世界屈指の舞台芸術施設の一つになる」と強調した。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120500228&amp;g=int</guid>
-      <pubDate>Fri, 04 Dec 2026 23:06:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>トランプ米大統領、プーチン氏「Ｇ２０出席せず」 ロシア外相が代表団</title>
-      <link>https://www.jiji.com/jc/article?k=2026120404611&amp;g=int</link>
-      <description>【ワシントン時事】トランプ米大統領は４日、南部フロリダ州で１４、１５両日行われる２０カ国・地域首脳会議（Ｇ２０サミット）に、ロシアのプーチン大統領が「出席しないと思う」と述べた。ホワイトハウスで記者団に語った。米政府はプーチン氏を招待していたが、２カ月連続での米ロ首脳会談は実現しない見通しとなった。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120404611&amp;g=int</guid>
-      <pubDate>Fri, 04 Dec 2026 23:19:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>銃殺刑執行認める ０９年の基地乱射事件―米最高裁</title>
-      <link>https://www.jiji.com/jc/article?k=2026120500234&amp;g=int</link>
-      <description>【ワシントン時事】米最高裁は４日、２００９年の陸軍基地乱射事件で死刑判決を受けた元軍医のニダル・マリク・ハサン死刑囚（５６）について、米軍による銃殺刑執行を認める判断を下した。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120500234&amp;g=int</guid>
-      <pubDate>Fri, 04 Dec 2026 23:20:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ＮＹ円、１６０円台後半</title>
-      <link>https://www.jiji.com/jc/article?k=2026120500244&amp;g=int</link>
-      <description>【ニューヨーク時事】週末４日のニューヨーク外国為替市場では、予想外に低調な米雇用統計の発表を受け、円買い・ドル売りがやや優勢となり、円相場は１ドル＝１６０円台後半で小幅上昇した。午後５時現在は１６０円７０～８０銭と、前日同時刻比１４銭の円高・ドル安。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120500244&amp;g=int</guid>
-      <pubDate>Fri, 04 Dec 2026 23:43:00 +0000</pubDate>
     </item>
     <item>
       <title>「選挙求む」小型機がビラ散布 大統領「挑発行為」と反発―キューバ</title>
@@ -136,13 +80,6 @@
       <pubDate>Sat, 05 Dec 2026 02:17:00 +0000</pubDate>
     </item>
     <item>
-      <title>アメリカ軍の戦闘機墜落、パイロット救助 ホルムズ海峡周辺 艦船の護衛やイラン攻撃に従事</title>
-      <link>https://www.jiji.com/jc/article?k=2026120500269&amp;g=int</link>
-      <description>【ワシントン時事】米紙ウォール・ストリート・ジャーナル（電子版）は４日、米軍のＦ１６戦闘機が原油輸送の要衝ホルムズ海峡周辺で墜落したと報じた。パイロットは米軍の無人艇に救助された。墜落原因を調査中という。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120500269&amp;g=int</guid>
-      <pubDate>Sat, 05 Dec 2026 02:35:00 +0000</pubDate>
-    </item>
-    <item>
       <title>エヌビディアＣＥＯ、「覚えていない」１３８回 非公開聴取で 「知らない」も１２２回</title>
       <link>https://www.jiji.com/jc/article?k=2026120500304&amp;g=int</link>
       <description>【ワシントン時事】米下院外交委員会などは４日、半導体大手エヌビディアのジェンスン・フアン最高経営責任者（ＣＥＯ）に対する１日の非公開聴取での証言を公表した。同委の声明によると、フアン氏は「覚えていない」を１３８回、「知らない」を１２２回繰り返していた。下院情報特別委員会は４日、フアン氏に対する非公開聴取を１０日に実施すると発表した。</description>
@@ -155,6 +92,62 @@
       <description>【ニューヨーク時事】代表的な暗号資産（仮想通貨）のビットコイン（ＢＴＣ）相場は４日の取引で急落し、節目の１ＢＴＣ＝５万ドル（約８００万円）を割り込み、一時４万１０００ドル台まで下落した。米メディアによると、約３年ぶりの安値を付けた。</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120500306&amp;g=int</guid>
       <pubDate>Sat, 05 Dec 2026 02:51:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>「トランプ負けて幸せ」 ブラジル大統領、対米批判強める</title>
+      <link>https://www.jiji.com/jc/article?k=2026120500334&amp;g=int</link>
+      <description>【サンパウロ時事】ブラジルのルラ大統領は４日、１１月に実施された米中間選挙で共和党が大敗したことを念頭に「トランプ（米大統領）が負けてとても幸せだ。民主主義は存続する」と述べた。ブラジルと米国は関税政策などを巡り激しく対立しており、トランプ氏への批判を一段と強めた格好だ。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120500334&amp;g=int</guid>
+      <pubDate>Sat, 05 Dec 2026 05:07:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>高速トンネル火災、２６人死亡 中国福建省</title>
+      <link>https://www.jiji.com/jc/article?k=2026120500336&amp;g=int</link>
+      <description>【香港時事】中国福建省福鼎市にある高速道路のトンネルで４日深夜、火災が発生し、２６人が死亡した。大型トラックが炎上し、後続の車両がトンネル内に閉じ込められた。すでに鎮火し、当局が原因を調べている。国営中央テレビが５日報じた。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120500336&amp;g=int</guid>
+      <pubDate>Sat, 05 Dec 2026 05:09:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>中国系ハッカーが関与か 米政府機関へのサイバー攻撃</title>
+      <link>https://www.jiji.com/jc/article?k=2026120500337&amp;g=int</link>
+      <description>【ニューヨーク時事】米紙ニューヨーク・タイムズ（電子版）は４日、中央情報局（ＣＩＡ）や連邦捜査局（ＦＢＩ）など複数の政府機関へのサイバー攻撃に中国と関係のあるハッカーが関与している可能性が高いと報じた。システムへの侵入には、高度な人工知能（ＡＩ）のハッキングツールが使われたとみられる。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120500337&amp;g=int</guid>
+      <pubDate>Sat, 05 Dec 2026 05:10:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>核禁条約、再検討会議が閉幕 核抑止は「誤った概念」宣言採択</title>
+      <link>https://www.jiji.com/jc/article?k=2026120500214&amp;g=int</link>
+      <description>【ニューヨーク時事】米ニューヨークの国連本部で開催された核兵器禁止条約の初めての再検討会議は４日、「深刻化する核の脅威に立ち向かう揺るぎない関与」を再確認する宣言を採択し、閉幕した。核抑止について「受け入れ難い核リスクを生み出し、全ての人の生存を脅かす誤った概念だ」と異議を唱えた。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120500214&amp;g=int</guid>
+      <pubDate>Sat, 05 Dec 2026 05:13:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>米大統領報道官にウォルツ国連大使 情報管理問題で昨年補佐官更迭</title>
+      <link>https://www.jiji.com/jc/article?k=2026120500343&amp;g=int</link>
+      <description>【ワシントン時事】トランプ米大統領は４日、次期大統領報道官にウォルツ国連大使を起用するとＳＮＳで発表した。来年１月１日付で就任する。ウォルツ氏は昨年、軍事作戦を巡る情報管理問題で大統領補佐官（国家安全保障担当）を事実上更迭された経緯がある。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120500343&amp;g=int</guid>
+      <pubDate>Sat, 05 Dec 2026 06:32:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>北京の日本人学校、ピーク時から在籍者激減 創立５０年記念式典開かれる―中国</title>
+      <link>https://www.jiji.com/jc/article?k=2026120500389&amp;g=int</link>
+      <description>【北京時事】中国・北京で５日、現地の日本人学校の創立５０年を祝う記念式典が開かれた。児童・生徒や来賓ら約４５０人が参加した。日中関係悪化などの影響で、小学部と中学部に在籍する児童・生徒の数はピーク時から激減している。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120500389&amp;g=int</guid>
+      <pubDate>Sat, 05 Dec 2026 07:42:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>武装集団が鉱山襲撃 豪州出身者ら人質に―パキスタン</title>
+      <link>https://www.jiji.com/jc/article?k=2026120500394&amp;g=int</link>
+      <description>【ニューデリー時事】パキスタン南西部バルチスタン州で、武装した集団が鉱山を襲撃し、複数の作業員を人質に取った。人質は約３０人との情報があり、オーストラリア出身者も含まれる。治安部隊が救出作戦を始めた。地元メディアが５日伝えた。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120500394&amp;g=int</guid>
+      <pubDate>Sat, 05 Dec 2026 07:56:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>米戦闘機墜落、操縦士救助 「友軍誤射」とイラン主張―ホルムズ周辺</title>
+      <link>https://www.jiji.com/jc/article?k=2026120500269&amp;g=int</link>
+      <description>【ワシントン、カイロ時事】米紙ウォール・ストリート・ジャーナル（電子版）は４日、米軍のＦ１６戦闘機がイラン沖の原油輸送の要衝ホルムズ海峡周辺で墜落したと報じた。パイロットは米軍の無人艇に救助された。イラン軍は５日、墜落は別の米軍機の誤射によるものと主張し、イラン側の関与を否定した。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120500269&amp;g=int</guid>
+      <pubDate>Sat, 05 Dec 2026 08:38:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
