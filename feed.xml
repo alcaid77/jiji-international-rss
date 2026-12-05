@@ -8,13 +8,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 01:16:19 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 04:59:22 +0000</lastBuildDate>
     <item>
-      <title>リゾートに手作り「防音室」 邦人３５人拘束、中国人指示役か―ネパール</title>
-      <link>https://www.jiji.com/jc/article?k=2026112900232&amp;g=int</link>
-      <description>【バルタリ（ネパール）時事】ヒマラヤ山脈を望むリゾートに手作りの「防音室」があった。ネパールの宿泊施設で日本人３５人と中国人５人の男が１８日に身柄を拘束された事件。２９日までの内部の取材を通じ、孤立した場所に築かれた詐欺拠点の実態が見えてきた。指示役は中国人とみられることも分かった。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026112900232&amp;g=int</guid>
-      <pubDate>Sun, 29 Nov 2026 22:05:00 +0000</pubDate>
+      <title>ノーベル賞委員長を事実上解任 「内紛」影響か―ノルウェー与党</title>
+      <link>https://www.jiji.com/jc/article?k=2026120300205&amp;g=int</link>
+      <description>【ロンドン時事】ノルウェーの与党労働党は２日、ノーベル平和賞を授与する同国ノーベル賞委員会のフリードネス委員長を再任しないと決定した。事実上の解任で、報道によると、２期目を目指す現職委員長の非再任は初めて。与党内の「内紛」が影響したとの見方もある。５人で構成される委員会の新たな委員には神学者のシュトゥルラ・スタールセット氏が指名された。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120300205&amp;g=int</guid>
+      <pubDate>Wed, 02 Dec 2026 22:33:00 +0000</pubDate>
     </item>
     <item>
       <title>パプア独立運動巡り１１人死亡 インドネシア、暴力相次ぐ</title>
@@ -22,6 +22,13 @@
       <description>パプア独立運動巡り１１人死亡 インドネシア、暴力相次ぐ</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120300637&amp;g=int&amp;p=20261203ax04S&amp;rel=pv</guid>
       <pubDate>Thu, 03 Dec 2026 05:21:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>エヌビディア半導体、ＰＣ搭載で密輸 フアンＣＥＯ「供給網の過程で流出」、スパイ絡みは否定―米公聴会</title>
+      <link>https://www.jiji.com/jc/article?k=2026120403591&amp;g=int</link>
+      <description>【ワシントン時事】米半導体大手エヌビディアのフアン最高経営責任者（ＣＥＯ）は３日の上院銀行委員会での公聴会で、「残念ながら当社の半導体を搭載したコンピューター（ＰＣ）が密輸されている」と述べた。「供給網の過程で半導体が流出している」と主張したが、スパイ疑惑に絡んだ中国への流出は否定した。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120403591&amp;g=int</guid>
+      <pubDate>Fri, 04 Dec 2026 01:46:00 +0000</pubDate>
     </item>
     <item>
       <title>「進展あるが合意まだ」 スペースＸ統合、Ｘマスまでに発表か―米テスラ</title>
@@ -38,46 +45,11 @@
       <pubDate>Fri, 04 Dec 2026 06:57:00 +0000</pubDate>
     </item>
     <item>
-      <title>ロシア核開発拠点で事故、５人死亡 周辺への影響否定</title>
-      <link>https://www.jiji.com/jc/article?k=2026120404378&amp;g=int</link>
-      <description>タス通信などは４日、ロシア中部ニジニーノブゴロド州の閉鎖都市サロフにある「ロシア核センター・全ロシア実験物理学研究所」の施設内で３日に事故が発生し、職員５人が死亡したと伝えた。核物質を扱わないエリアで火災が発生した。周辺住民などへの影響はないとしている。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120404378&amp;g=int</guid>
-      <pubDate>Fri, 04 Dec 2026 10:22:00 +0000</pubDate>
-    </item>
-    <item>
       <title>取引停止後も関係継続 米議会、対中規制へ追及―エヌビディア</title>
       <link>https://www.jiji.com/jc/article?k=2026120404267&amp;g=int</link>
       <description>【ワシントン時事】米半導体大手エヌビディアが先端品の販売を停止した後も、ジェンスン・フアン最高経営責任者（ＣＥＯ）はスパイと疑われる女性と不倫関係を続けていた。３日の上院公聴会で、相手のアリス・フアン氏が幹部を務めたシンガポールのメガスピード社による半導体の中国への不正輸出はなかったと証言。だが、フアン氏の疑惑追及で、議会では対中規制強化の動きに弾みがついている。</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120404267&amp;g=int</guid>
       <pubDate>Fri, 04 Dec 2026 12:37:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>平和条約交渉「再開できず残念」 領事面会遅れを批判―武藤駐ロ大使</title>
-      <link>https://www.jiji.com/jc/article?k=2026120500146&amp;g=int</link>
-      <description>武藤顕駐ロシア大使は４日、離任前にモスクワの日本大使館で記者会見した。ロシアのウクライナ侵攻を受けて中断が続く北方墓参と日ロ平和条約交渉の再開が在任中の最優先事項だったと述べ、「いずれもかなわなかったことは誠に残念だ」と語った。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120500146&amp;g=int</guid>
-      <pubDate>Fri, 04 Dec 2026 20:59:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ＥＵ、「暴走」巡り正式調査へ 米オープンＡＩとアンソロ社―米報道</title>
-      <link>https://www.jiji.com/jc/article?k=2026120500166&amp;g=int</link>
-      <description>【シリコンバレー時事】米ブルームバーグ通信は４日、米オープンＡＩと米人工知能（ＡＩ）開発企業アンソロピックのＡＩが「暴走」し他社をサイバー攻撃した事案を巡り、欧州連合（ＥＵ）が正式な調査に乗り出すと報じた。ＥＵの執行機関である欧州委員会が早ければ月内にも手続きを開始する計画だという。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120500166&amp;g=int</guid>
-      <pubDate>Fri, 04 Dec 2026 21:35:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ロシア「影の船団」取り締まり強化 ウクライナ支援会合―英仏</title>
-      <link>https://www.jiji.com/jc/article?k=2026120500176&amp;g=int</link>
-      <description>【パリ時事】ウクライナを支援する英仏など約４０カ国は４日、パリで開かれた閣僚級会合で、西側の制裁を回避してロシア産原油などを運ぶ「影の船団」の取り締まり強化で一致した。会合を共催した英仏が共同声明で明らかにした。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120500176&amp;g=int</guid>
-      <pubDate>Fri, 04 Dec 2026 21:46:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>イラン大統領、米と「対話の用意」 パキスタンが協議提案</title>
-      <link>https://www.jiji.com/jc/article?k=2026120500183&amp;g=int</link>
-      <description>【カイロ時事】イランのペゼシュキアン大統領は４日、首都テヘランで開かれた国際会議で、米国との戦闘終結に向け、「依然として対話の用意がある」と強調した。国営通信が伝えた。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120500183&amp;g=int</guid>
-      <pubDate>Fri, 04 Dec 2026 21:56:00 +0000</pubDate>
     </item>
     <item>
       <title>ボルトン元補佐官に禁錮６月 機密情報を不法保持―米地裁</title>
@@ -122,13 +94,6 @@
       <pubDate>Fri, 04 Dec 2026 23:20:00 +0000</pubDate>
     </item>
     <item>
-      <title>四半期報告書提出できず 内部統制に重大な不備―米エヌビディア</title>
-      <link>https://www.jiji.com/jc/article?k=2026120500222&amp;g=int</link>
-      <description>【シリコンバレー時事】米半導体大手エヌビディアは４日、財務などに関する四半期報告書（フォーム１０Ｑ）を米証券取引委員会（ＳＥＣ）に期限内に提出することができず、延期を申請したと明らかにした。内部統制に「重大な不備」があったという。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120500222&amp;g=int</guid>
-      <pubDate>Fri, 04 Dec 2026 23:40:00 +0000</pubDate>
-    </item>
-    <item>
       <title>ＮＹ円、１６０円台後半</title>
       <link>https://www.jiji.com/jc/article?k=2026120500244&amp;g=int</link>
       <description>【ニューヨーク時事】週末４日のニューヨーク外国為替市場では、予想外に低調な米雇用統計の発表を受け、円買い・ドル売りがやや優勢となり、円相場は１ドル＝１６０円台後半で小幅上昇した。午後５時現在は１６０円７０～８０銭と、前日同時刻比１４銭の円高・ドル安。</description>
@@ -157,11 +122,39 @@
       <pubDate>Sat, 05 Dec 2026 00:43:00 +0000</pubDate>
     </item>
     <item>
-      <title>米戦闘機墜落、パイロット救助 ホルムズ海峡周辺</title>
+      <title>米オープンＡＩ、売上目標下回る １０～１２月期、新型モデル不振―報道</title>
+      <link>https://www.jiji.com/jc/article?k=2026120500298&amp;g=int</link>
+      <description>【シリコンバレー時事】米紙ウォール・ストリート・ジャーナルは３日、米オープンＡＩの２０２６年１０～１２月期の売上高が社内目標を下回っていると報じた。１１月に公開した新型ＡＩ（人工知能）モデル「ＧＰＴ６．２」の利用が振るわなかったことが主な要因だという。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120500298&amp;g=int</guid>
+      <pubDate>Sat, 05 Dec 2026 02:07:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>四半期報告書提出できず 内部統制に重大な不備―米エヌビディア</title>
+      <link>https://www.jiji.com/jc/article?k=2026120500222&amp;g=int</link>
+      <description>【シリコンバレー時事】米半導体大手エヌビディアは４日、財務などに関する四半期報告書（フォーム１０Ｑ）を米証券取引委員会（ＳＥＣ）に期限内に提出することができず、延期を届け出た。スパイ疑惑のある女性らとの不倫問題などが明らかになったフアン最高経営責任者（ＣＥＯ）への調査の中で、内部統制に「重大な不備」が判明し、書類作成に追加の時間が必要となったという。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120500222&amp;g=int</guid>
+      <pubDate>Sat, 05 Dec 2026 02:17:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>アメリカ軍の戦闘機墜落、パイロット救助 ホルムズ海峡周辺 艦船の護衛やイラン攻撃に従事</title>
       <link>https://www.jiji.com/jc/article?k=2026120500269&amp;g=int</link>
       <description>【ワシントン時事】米紙ウォール・ストリート・ジャーナル（電子版）は４日、米軍のＦ１６戦闘機が原油輸送の要衝ホルムズ海峡周辺で墜落したと報じた。パイロットは米軍の無人艇に救助された。墜落原因を調査中という。</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120500269&amp;g=int</guid>
-      <pubDate>Sat, 05 Dec 2026 00:44:00 +0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 02:35:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>エヌビディアＣＥＯ、「覚えていない」１３８回 非公開聴取で 「知らない」も１２２回</title>
+      <link>https://www.jiji.com/jc/article?k=2026120500304&amp;g=int</link>
+      <description>【ワシントン時事】米下院外交委員会などは４日、半導体大手エヌビディアのジェンスン・フアン最高経営責任者（ＣＥＯ）に対する１日の非公開聴取での証言を公表した。同委の声明によると、フアン氏は「覚えていない」を１３８回、「知らない」を１２２回繰り返していた。下院情報特別委員会は４日、フアン氏に対する非公開聴取を１０日に実施すると発表した。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120500304&amp;g=int</guid>
+      <pubDate>Sat, 05 Dec 2026 02:47:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ビットコイン、３年ぶり安値 ＡＩ進歩で暗号技術に不安</title>
+      <link>https://www.jiji.com/jc/article?k=2026120500306&amp;g=int</link>
+      <description>【ニューヨーク時事】代表的な暗号資産（仮想通貨）のビットコイン（ＢＴＣ）相場は４日の取引で急落し、節目の１ＢＴＣ＝５万ドル（約８００万円）を割り込み、一時４万１０００ドル台まで下落した。米メディアによると、約３年ぶりの安値を付けた。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120500306&amp;g=int</guid>
+      <pubDate>Sat, 05 Dec 2026 02:51:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
