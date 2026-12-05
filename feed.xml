@@ -8,20 +8,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 08:49:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 12:57:47 +0000</lastBuildDate>
     <item>
       <title>パプア独立運動巡り１１人死亡 インドネシア、暴力相次ぐ</title>
       <link>https://www.jiji.com/jc/article?k=2026120300637&amp;g=int&amp;p=20261203ax04S&amp;rel=pv</link>
       <description>パプア独立運動巡り１１人死亡 インドネシア、暴力相次ぐ</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120300637&amp;g=int&amp;p=20261203ax04S&amp;rel=pv</guid>
       <pubDate>Thu, 03 Dec 2026 05:21:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>エヌビディア半導体、ＰＣ搭載で密輸 フアンＣＥＯ「供給網の過程で流出」、スパイ絡みは否定―米公聴会</title>
-      <link>https://www.jiji.com/jc/article?k=2026120403591&amp;g=int</link>
-      <description>【ワシントン時事】米半導体大手エヌビディアのフアン最高経営責任者（ＣＥＯ）は３日の上院銀行委員会での公聴会で、「残念ながら当社の半導体を搭載したコンピューター（ＰＣ）が密輸されている」と述べた。「供給網の過程で半導体が流出している」と主張したが、スパイ疑惑に絡んだ中国への流出は否定した。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120403591&amp;g=int</guid>
-      <pubDate>Fri, 04 Dec 2026 01:46:00 +0000</pubDate>
     </item>
     <item>
       <title>「進展あるが合意まだ」 スペースＸ統合、Ｘマスまでに発表か―米テスラ</title>
@@ -136,18 +129,18 @@
       <pubDate>Sat, 05 Dec 2026 07:42:00 +0000</pubDate>
     </item>
     <item>
-      <title>武装集団が鉱山襲撃 豪州出身者ら人質に―パキスタン</title>
-      <link>https://www.jiji.com/jc/article?k=2026120500394&amp;g=int</link>
-      <description>【ニューデリー時事】パキスタン南西部バルチスタン州で、武装した集団が鉱山を襲撃し、複数の作業員を人質に取った。人質は約３０人との情報があり、オーストラリア出身者も含まれる。治安部隊が救出作戦を始めた。地元メディアが５日伝えた。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120500394&amp;g=int</guid>
-      <pubDate>Sat, 05 Dec 2026 07:56:00 +0000</pubDate>
-    </item>
-    <item>
       <title>米戦闘機墜落、操縦士救助 「友軍誤射」とイラン主張―ホルムズ周辺</title>
       <link>https://www.jiji.com/jc/article?k=2026120500269&amp;g=int</link>
       <description>【ワシントン、カイロ時事】米紙ウォール・ストリート・ジャーナル（電子版）は４日、米軍のＦ１６戦闘機がイラン沖の原油輸送の要衝ホルムズ海峡周辺で墜落したと報じた。パイロットは米軍の無人艇に救助された。イラン軍は５日、墜落は別の米軍機の誤射によるものと主張し、イラン側の関与を否定した。</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120500269&amp;g=int</guid>
       <pubDate>Sat, 05 Dec 2026 08:38:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>武装集団が鉱山襲撃、５人死亡 豪州出身者ら人質に―パキスタン</title>
+      <link>https://www.jiji.com/jc/article?k=2026120500394&amp;g=int</link>
+      <description>【ニューデリー時事】パキスタン南西部バルチスタン州で、武装した集団が鉱山を襲撃し、複数の作業員を人質に取った。治安当局が救出作戦を展開しており、ブグティ州首相は５日、作戦に伴う交戦で襲撃犯３人を殺害した一方、民間人を含む５人が死亡したと明らかにした。人質にはオーストラリア出身者もおり、全体で約３０人に上るとの情報もある。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120500394&amp;g=int</guid>
+      <pubDate>Sat, 05 Dec 2026 10:12:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
