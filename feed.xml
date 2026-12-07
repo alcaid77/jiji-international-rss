@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 13:11:58 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 17:01:08 +0000</lastBuildDate>
     <item>
       <title>パプア独立運動巡り１１人死亡 インドネシア、暴力相次ぐ</title>
       <link>https://www.jiji.com/jc/article?k=2026120300637&amp;g=int&amp;p=20261203ax04S&amp;rel=pv</link>
@@ -38,13 +38,6 @@
       <pubDate>Sun, 06 Dec 2026 10:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>世界の武器収益、過去最高に 日本２３％増、「最も力強い成長」</title>
-      <link>https://www.jiji.com/jc/article?k=2026120700202&amp;g=int</link>
-      <description>【ロンドン時事】スウェーデンのストックホルム国際平和研究所（ＳＩＰＲＩ）が７日発表した最新データによると、世界の武器製造企業上位１００社の収益は２０２５年、前年比実質７．７％増の７６６０億ドル（約１２３兆円）と、過去最高に達した。ロシアのウクライナ侵攻などで緊張が高まる欧州で、軍装備需要が増したことが主因。また、人工知能（ＡＩ）に特化した企業２社が初めてランクインし、ＡＩ技術の軍事利用が一段と進んだことが示された。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120700202&amp;g=int</guid>
-      <pubDate>Sun, 06 Dec 2026 23:18:00 +0000</pubDate>
-    </item>
-    <item>
       <title>野党党首、組閣完了を報告 近く信任投票、ネタニヤフ氏退陣も―イスラエル</title>
       <link>https://www.jiji.com/jc/article?k=2026120700118&amp;g=int</link>
       <description>【カイロ時事】イスラエルの中道政党ヤシャルのアイゼンコット党首は６日、組閣を指示したヘルツォグ大統領に対し、組閣に「成功した」と報告した。近く国会（定数１２０）で行われる信任投票で認められれば、パレスチナ自治区ガザやイランなどへの軍事作戦で強硬姿勢を貫いたネタニヤフ暫定首相は退陣する。</description>
@@ -56,13 +49,6 @@
       <link>https://www.jiji.com/jc/article?k=2026120700557&amp;g=int</link>
       <description>【ソウル時事】韓国の半導体大手ＳＫハイニックスは７日までに、日本に研究開発（Ｒ＆Ｄ）センターを設立すると明らかにした。同社関係者は時事通信の取材に対し、「日本の半導体エコシステムとの協力強化」が目的だと述べた。設立時期や場所などの詳細は「今後、確定する予定だ」としている。</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120700557&amp;g=int</guid>
-      <pubDate>Mon, 07 Dec 2026 05:49:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>米当局、ＡＩ暗号研究に規制検討 安全リスク考慮―報道</title>
-      <link>https://www.jiji.com/jc/article?k=2026120700556&amp;g=int</link>
-      <description>【ワシントン時事】ロイター通信は６日、米国家安全保障局（ＮＳＡ）が、人工知能（ＡＩ）関連企業によるＡＩを活用した暗号技術の研究に関し、広範な規制の導入を検討していると報じた。デジタル経済を支える暗号技術を巡っては、ＡＩが脆弱（ぜいじゃく）性を発見し、解読する可能性があるとの懸念が金融市場で強まっており、安全リスクへの対応が重要課題として浮上している。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120700556&amp;g=int</guid>
       <pubDate>Mon, 07 Dec 2026 05:49:00 +0000</pubDate>
     </item>
     <item>
@@ -148,6 +134,20 @@
       <description>【ニューヨーク時事】米実業家イーロン・マスク氏が最高経営責任者（ＣＥＯ）を務める米電気自動車（ＥＶ）大手テスラは７日、同じくマスク氏が経営する宇宙・人工知能（ＡＩ）企業スペースＸとの統合協議を打ち切ったと発表した。両社の特別委員会が事業統合の条件を巡り交渉してきたが、「評価額などを含む条件について合意に至ることができなかった」（テスラ）としている。</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120700946&amp;g=int</guid>
       <pubDate>Mon, 07 Dec 2026 13:04:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>米制裁撤回へ対話グループ設置 締約国会議で決議採択―ＩＣＣ</title>
+      <link>https://www.jiji.com/jc/article?k=2026120701012&amp;g=int</link>
+      <description>【ブリュッセル時事】オランダ・ハーグで開かれている国際刑事裁判所（ＩＣＣ）締約国会議は最終日の７日、米国など非締約国との対話を担うグループの設置を盛り込んだ決議を全会一致で採択した。トランプ米政権によるＩＣＣ本体への制裁が来年４月７日に全面発動されるのを前に、締約国は制裁撤回に向けた対米交渉を本格化させる。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120701012&amp;g=int</guid>
+      <pubDate>Mon, 07 Dec 2026 14:33:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>「急に具合が悪くなる」が候補 作品賞など５部門―米Ｇグローブ賞</title>
+      <link>https://www.jiji.com/jc/article?k=2026120700989&amp;g=int</link>
+      <description>【ロサンゼルス時事】米国の第８４回ゴールデン・グローブ賞の各賞候補作品が７日発表され、濱口竜介監督の映画「急に具合が悪くなる」が作品賞や非英語映画賞など５部門の候補に選ばれた。助演女優賞で、出演した岡本多緒さんが候補に入った。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120700989&amp;g=int</guid>
+      <pubDate>Mon, 07 Dec 2026 14:40:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
