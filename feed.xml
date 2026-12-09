@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 17:27:28 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 21:07:43 +0000</lastBuildDate>
     <item>
       <title>「進展あるが合意まだ」 スペースＸ統合、Ｘマスまでに発表か―米テスラ</title>
       <link>https://www.jiji.com/jc/article?k=2026120404097&amp;g=int&amp;p=20261204ax02S&amp;rel=pv</link>
@@ -24,11 +24,11 @@
       <pubDate>Sun, 06 Dec 2026 10:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>クラウド、巨大ＩＴ規制対象に アマゾンとＭＳ、競争確保へ―ＥＵ</title>
-      <link>https://www.jiji.com/jc/article?k=2026120800665&amp;g=int</link>
-      <description>【ブリュッセル時事】欧州連合（ＥＵ）欧州委員会は８日、米アマゾン・ドット・コムと米マイクロソフト（ＭＳ）のクラウドサービスを、巨大ＩＴ企業による競争阻害行為などを禁じたデジタル市場法（ＤＭＡ）の規制対象に指定したと発表した。クラウド分野での指定は初めて。顧客の囲い込みを防ぎ、公正な競争を促す狙いがある。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120800665&amp;g=int</guid>
-      <pubDate>Tue, 08 Dec 2026 11:46:00 +0000</pubDate>
+      <title>政府閉鎖なら日本に影響 「駐留米軍移動」、民主へ圧力―トランプ氏</title>
+      <link>https://www.jiji.com/jc/article?k=2026120800214&amp;g=int</link>
+      <description>【ワシントン時事】トランプ米大統領は７日、連邦政府の予算切れが１１日に迫る中、「政府機関の閉鎖になれば、ウクライナや他のいかなる国にも渡す資金はなくなり、日本や韓国にも影響する」と記者団に語った。これに先立ち「民主党が政府閉鎖を強いるなら、アジア、欧州、アフリカなどの地域から（米軍）部隊を移動させざるを得なくなる」とＳＮＳに投稿した。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120800214&amp;g=int</guid>
+      <pubDate>Tue, 08 Dec 2026 02:16:00 +0000</pubDate>
     </item>
     <item>
       <title>道新記者の拘束不服を棄却 近く延長審理か、モニター越しに姿―ロシア裁判所</title>
@@ -50,27 +50,6 @@
       <description>米議長下できしむ多国間協調 ＡＩなど重要議題、大国外交の陰に―１４日からＧ２０サミット</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120801852&amp;g=int&amp;p=20261208ax12S&amp;rel=pv</guid>
       <pubDate>Tue, 08 Dec 2026 22:07:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>１１月の中国消費者物価、０．６％上昇 通年でプラス転換も</title>
-      <link>https://www.jiji.com/jc/article?k=2026120900669&amp;g=int</link>
-      <description>【北京時事】中国国家統計局が９日発表した１１月の消費者物価指数（ＣＰＩ）は前年同月比０．６％上昇した。企業の出荷価格を示す卸売物価指数（ＰＰＩ）は５．３％上昇。中東産原油の供給回復に伴いガソリン代や輸送費が下がり、両指数とも伸びが前月から縮小した。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120900669&amp;g=int</guid>
-      <pubDate>Wed, 09 Dec 2026 03:15:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>１６歳未満と性交すれば終身刑も 英国で厳罰化、来年３月施行</title>
-      <link>https://www.jiji.com/jc/article?k=2026120900764&amp;g=int</link>
-      <description>【ロンドンＡＦＰ時事】英政府は８日、１６歳未満の子供と性交渉を持った大人への罰則を大幅に強化する改正法を来年３月１５日に施行すると発表した。現在は「グレーゾーン」とされる１３～１５歳と性交した１８歳以上の加害者について、最高刑が禁錮１４年から終身刑に引き上げられる。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120900764&amp;g=int</guid>
-      <pubDate>Wed, 09 Dec 2026 05:06:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>アジア新興国、２６年は５％成長 ＡＩ需要がエネルギー高相殺―ＡＤＢ</title>
-      <link>https://www.jiji.com/jc/article?k=2026120900773&amp;g=int</link>
-      <description>【マニラ時事】アジア開発銀行（ＡＤＢ）は９日、アジア太平洋地域の新興４３カ国の経済見通しを改定し、２０２６年の成長率を前回９月時点から据え置き５．０％とした。人工知能（ＡＩ）関連製品の強い需要が、中東情勢悪化に伴うエネルギー価格高騰の影響を相殺していると分析した。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120900773&amp;g=int</guid>
-      <pubDate>Wed, 09 Dec 2026 05:19:00 +0000</pubDate>
     </item>
     <item>
       <title>側近ハープ氏がＦＲＢに利下げ要求メール トランプ氏「世界一低くすべき」―報道</title>
@@ -155,6 +134,27 @@
       <description>ロシアの裁判所は９日、北海道新聞記者の勾留を３カ月延長した。</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121000016&amp;g=int</guid>
       <pubDate>Wed, 09 Dec 2026 15:25:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>道新記者、スパイ容疑否定 ロシア</title>
+      <link>https://www.jiji.com/jc/article?k=2026121000204&amp;g=int</link>
+      <description>ロシアで拘束されている北海道新聞の今井裕紀記者は９日、法廷で「私はジャーナリストであり、それ以外の何者でもない」と述べ、スパイ容疑を否定した。「妻と娘にパパは元気だとお伝えください」とも語った。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121000204&amp;g=int</guid>
+      <pubDate>Wed, 09 Dec 2026 19:35:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>米ＦＲＢ、２会合ぶり利上げ 来年は２回上げ想定―インフレ抑制に全力</title>
+      <link>https://www.jiji.com/jc/article?k=2026121000187&amp;g=int</link>
+      <description>【ワシントン時事】米連邦準備制度理事会（ＦＲＢ）は９日、連邦公開市場委員会（ＦＯＭＣ）で政策金利を０．２５％引き上げ、４．００～４．２５％とすることを決めた。利上げは９月以来２会合ぶり。同時に示した政策金利見通しでは来年、２回の引き上げを想定した。米イラン紛争に伴うエネルギー高や人工知能（ＡＩ）投資ブームを背景とした根強いインフレの抑制に全力を挙げる。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121000187&amp;g=int</guid>
+      <pubDate>Wed, 09 Dec 2026 20:04:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>カナダ中銀、０．２５％利上げ ２会合連続、インフレ抑制</title>
+      <link>https://www.jiji.com/jc/article?k=2026121000240&amp;g=int</link>
+      <description>【ニューヨーク時事】カナダ銀行（中央銀行）は９日、主要政策金利である翌日物金利の水準を０．２５％引き上げ、２．７５％にすると発表した。利上げは２会合連続で物価高を抑制する狙い。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121000240&amp;g=int</guid>
+      <pubDate>Wed, 09 Dec 2026 20:12:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
