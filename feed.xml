@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 17:30:55 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:11:26 +0000</lastBuildDate>
     <item>
       <title>「進展あるが合意まだ」 スペースＸ統合、Ｘマスまでに発表か―米テスラ</title>
       <link>https://www.jiji.com/jc/article?k=2026120404097&amp;g=int&amp;p=20261204ax02S&amp;rel=pv</link>
@@ -29,13 +29,6 @@
       <description>【ワシントン時事】トランプ米大統領は７日、連邦政府の予算切れが１１日に迫る中、「政府機関の閉鎖になれば、ウクライナや他のいかなる国にも渡す資金はなくなり、日本や韓国にも影響する」と記者団に語った。これに先立ち「民主党が政府閉鎖を強いるなら、アジア、欧州、アフリカなどの地域から（米軍）部隊を移動させざるを得なくなる」とＳＮＳに投稿した。</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120800214&amp;g=int</guid>
       <pubDate>Tue, 08 Dec 2026 02:16:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>クラウド、巨大ＩＴ規制対象に アマゾンとＭＳ、競争確保へ―ＥＵ</title>
-      <link>https://www.jiji.com/jc/article?k=2026120800665&amp;g=int</link>
-      <description>【ブリュッセル時事】欧州連合（ＥＵ）欧州委員会は８日、米アマゾン・ドット・コムと米マイクロソフト（ＭＳ）のクラウドサービスを、巨大ＩＴ企業による競争阻害行為などを禁じたデジタル市場法（ＤＭＡ）の規制対象に指定したと発表した。クラウド分野での指定は初めて。顧客の囲い込みを防ぎ、公正な競争を促す狙いがある。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120800665&amp;g=int</guid>
-      <pubDate>Tue, 08 Dec 2026 11:46:00 +0000</pubDate>
     </item>
     <item>
       <title>道新記者の拘束不服を棄却 近く延長審理か、モニター越しに姿―ロシア裁判所</title>
@@ -71,20 +64,6 @@
       <description>【ワシントン時事】米下院は９日、米大統領らによる個別株の購入を禁じる法案を可決した。トランプ大統領は、米半導体大手エヌビディアをはじめ多くの株式を保有しているほか、頻繁に売買を繰り返しており、利益相反がたびたび問題視されてきた。</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121000542&amp;g=int</guid>
       <pubDate>Thu, 10 Dec 2026 01:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>鶏のケージ飼育禁止へ 雄ひなの殺処分も―ＥＵ法案</title>
-      <link>https://www.jiji.com/jc/article?k=2026121000964&amp;g=int</link>
-      <description>【ブリュッセル時事】欧州連合（ＥＵ）欧州委員会は９日、動物福祉の向上に向け、鶏のケージ（おり）飼育を原則禁止する法案を発表した。採卵用の鶏の繁殖に伴って生まれる雄のひなの殺処分も原則禁じる。輸入する鶏卵や鶏肉などにも域内と同等の基準を満たすよう求める。成立には欧州議会と加盟国の承認が必要となる。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121000964&amp;g=int</guid>
-      <pubDate>Thu, 10 Dec 2026 06:45:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>暴力的兆候で会話停止も チャットＧＰＴ、早期介入―米オープンＡＩ</title>
-      <link>https://www.jiji.com/jc/article?k=2026121001064&amp;g=int</link>
-      <description>【シリコンバレー時事】米オープンＡＩは９日、対話型ＡＩ（人工知能）「チャットＧＰＴ」で、利用者が示す暴力的な兆候に早期介入する措置を導入すると発表した。会話を強制的に終了して、信頼できる人物への相談を促すなどし、安全性を向上させる。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121001064&amp;g=int</guid>
-      <pubDate>Thu, 10 Dec 2026 08:07:00 +0000</pubDate>
     </item>
     <item>
       <title>対日拡大抑止「永続的で不変」 非核三原則への明言避ける―米高官</title>
@@ -176,6 +155,20 @@
       <description>【ワシントン時事】トランプ米大統領は１０日、来年１月１０日に期限となる中国との貿易戦争の「休戦」について、「延長するつもりだ」と記者団に語った。トランプ氏は習近平中国国家主席と来週会談する予定。</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121001482&amp;g=int</guid>
       <pubDate>Thu, 10 Dec 2026 14:48:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>「今年の人」にアンソロピックＣＥＯ ＡＩの可能性とリスク代弁―タイム誌</title>
+      <link>https://www.jiji.com/jc/article?k=2026121100227&amp;g=int</link>
+      <description>【ニューヨーク時事】米誌タイムは１０日、毎年恒例の「今年の人」（パーソン・オブ・ザ・イヤー）に、米人工知能（ＡＩ）企業アンソロピックのダリオ・アモデイ最高経営責任者（ＣＥＯ）を選んだと発表した。「新たな知性の形を開拓し、新時代の可能性とリスクを代弁し、時代を画する競争をけん引した」ことが選定理由という。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121100227&amp;g=int</guid>
+      <pubDate>Thu, 10 Dec 2026 20:07:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>アイゼンコット政権承認 ネタニヤフ氏が退陣―イスラエル国会</title>
+      <link>https://www.jiji.com/jc/article?k=2026121100239&amp;g=int</link>
+      <description>【カイロ時事】イスラエル国会（定数１２０）は１０日、中道政党ヤシャルのアイゼンコット党首（６６）を首班とする新たな連立政権の信任投票を行い、賛成多数で承認した。政権交代が実現し、ネタニヤフ暫定首相（７７）の退陣が確定した。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121100239&amp;g=int</guid>
+      <pubDate>Thu, 10 Dec 2026 20:37:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
