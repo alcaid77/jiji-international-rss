@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 21:07:43 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 01:31:09 +0000</lastBuildDate>
     <item>
       <title>「進展あるが合意まだ」 スペースＸ統合、Ｘマスまでに発表か―米テスラ</title>
       <link>https://www.jiji.com/jc/article?k=2026120404097&amp;g=int&amp;p=20261204ax02S&amp;rel=pv</link>
@@ -38,13 +38,6 @@
       <pubDate>Tue, 08 Dec 2026 21:29:00 +0000</pubDate>
     </item>
     <item>
-      <title>複数幹部が中国当局と接触 メガスピード、工作員の可能性</title>
-      <link>https://www.jiji.com/jc/article?k=2026120900247&amp;g=int</link>
-      <description>【ワシントン時事】米紙ニューヨーク・タイムズ（電子版）は８日、複数の米当局者の話として、エヌビディア製半導体の対中密輸に関与した疑いのあるメガスピード社の複数の幹部が、中国の情報機関と継続的に接触していたと報じた。現在も在籍する社員らがおり、一部は中国の工作員として活動していた可能性があるという。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120900247&amp;g=int</guid>
-      <pubDate>Tue, 08 Dec 2026 21:44:00 +0000</pubDate>
-    </item>
-    <item>
       <title>米議長下できしむ多国間協調 ＡＩなど重要議題、大国外交の陰に―１４日からＧ２０サミット</title>
       <link>https://www.jiji.com/jc/article?k=2026120801852&amp;g=int&amp;p=20261208ax12S&amp;rel=pv</link>
       <description>米議長下できしむ多国間協調 ＡＩなど重要議題、大国外交の陰に―１４日からＧ２０サミット</description>
@@ -52,109 +45,123 @@
       <pubDate>Tue, 08 Dec 2026 22:07:00 +0000</pubDate>
     </item>
     <item>
-      <title>側近ハープ氏がＦＲＢに利下げ要求メール トランプ氏「世界一低くすべき」―報道</title>
-      <link>https://www.jiji.com/jc/article?k=2026120900778&amp;g=int</link>
-      <description>【ワシントン時事】米メディアは８日、トランプ米大統領の側近としてホワイトハウスに勤務するナタリー・ハープ氏が週末にかけて連邦準備制度理事会（ＦＲＢ）理事らに、トランプ氏が利下げを求めていると記した電子メールを送ったと報じた。ＦＲＢが８、９両日の金融政策会合で２会合ぶりの利上げに踏み切ることが確実視される中、政権が金融政策への介入を一段と強めた形。ＦＲＢの独立性がまたしても揺らぎそうだ。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120900778&amp;g=int</guid>
-      <pubDate>Wed, 09 Dec 2026 05:25:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>アサド政権崩壊２年、数万人祝福 「美しい日」と歓喜の声―シリア</title>
-      <link>https://www.jiji.com/jc/article?k=2026120900780&amp;g=int</link>
-      <description>【ダマスカスＡＦＰ時事】シリアのアサド政権が崩壊してから８日で２年が経過した。首都ダマスカスなど各地で数万人が街頭に繰り出し、父子２代で半世紀以上にわたった独裁政治の終えんを改めて祝った。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120900780&amp;g=int</guid>
-      <pubDate>Wed, 09 Dec 2026 05:25:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>韓国与党、最高裁長官の弾劾案提出 週内可決へ、保守系野党は批判</title>
-      <link>https://www.jiji.com/jc/article?k=2026120900899&amp;g=int</link>
-      <description>【ソウル時事】韓国の革新系与党「共に民主党」と革新系野党は９日、かねて対立していた※（※恵の心が日）喜大・最高裁長官の弾劾訴追案を国会に提出した。週内に可決される見通しだ。裁判官からは「司法の独立を損なう」と反発が拡大。保守系最大野党「国民の力」は「三権分立という憲政秩序の根幹が揺らぐ深刻な危機」と激しく批判している。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120900899&amp;g=int</guid>
-      <pubDate>Wed, 09 Dec 2026 06:45:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>鉱山襲撃受け攻撃応酬、６０人死傷か パキスタンとタリバン</title>
-      <link>https://www.jiji.com/jc/article?k=2026120900906&amp;g=int</link>
-      <description>【ニューデリー時事】パキスタン南西部バルチスタン州で武装集団が鉱山施設の労働者ら８人を殺害した事件は、同国軍と隣国アフガニスタンを支配するイスラム主義組織タリバンの部隊との攻撃の応酬に発展した。双方の主張に基づけば、９日までに計６０人以上が死傷した。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120900906&amp;g=int</guid>
-      <pubDate>Wed, 09 Dec 2026 06:50:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>【独自】「日本は共通のビジョン持つ国」 Ｇ２０で３度目の首脳会談へ―国交１６０年・駐日伊大使インタビュー</title>
-      <link>https://www.jiji.com/jc/article?k=2026120900931&amp;g=int</link>
-      <description>イタリアのマリオ・ヴァッターニ駐日大使は、東京都内で時事通信とのインタビューに応じ、来週の２０カ国・地域首脳会議（Ｇ２０サミット）に合わせて、メローニ伊首相と高市早苗首相が年内３度目の会談を行う見通しだと明らかにした。また、経済安全保障などを見据えて「日本は共通のビジョンを持つ国であり、アジアでの重要なパートナーだ」と語った。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120900931&amp;g=int</guid>
-      <pubDate>Wed, 09 Dec 2026 07:11:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>数学の難問「ＡＢＣ予想」、ＡＩで証明か アンソロピックの学者が主張</title>
-      <link>https://www.jiji.com/jc/article?k=2026120900963&amp;g=int</link>
-      <description>【シリコンバレー時事】米人工知能（ＡＩ）企業アンソロピックの数学者レベント・アルポゲ氏は８日までに、数学の難問「ＡＢＣ予想」などを人工知能（ＡＩ）を使って証明したと、Ｘ（旧ツイッター）への投稿で主張した。証明が正しければ、歴史的快挙となる。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120900963&amp;g=int</guid>
-      <pubDate>Wed, 09 Dec 2026 07:35:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>１０日に新政権信任投票 イスラエル議長</title>
-      <link>https://www.jiji.com/jc/article?k=2026120901104&amp;g=int</link>
-      <description>【カイロ時事】イスラエルメディアが９日報じたところによると、中道政党ヤシャルのアイゼンコット党首が率いる新たな連立政権に対する国会（定数１２０）の信任投票について、議長は１０日に行う意向を示した。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120901104&amp;g=int</guid>
-      <pubDate>Wed, 09 Dec 2026 08:57:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>フーシ派がサウジ高層ビル攻撃 南部ガス施設で火災</title>
-      <link>https://www.jiji.com/jc/article?k=2026120900262&amp;g=int</link>
-      <description>【カイロ時事】ＡＦＰ通信などによると、サウジアラビアの首都リヤドの高層ビル「キングダム・タワー」が９日、サウジと対立するイエメンの親イラン武装組織フーシ派のミサイル攻撃を受け、１３人が負傷した。タワーは９９階建てで高さ約３００メートルを誇る。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120900262&amp;g=int</guid>
-      <pubDate>Wed, 09 Dec 2026 10:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>台湾新幹線、１２編成追加購入へ 日立・東芝連合から、１２５０億円</title>
-      <link>https://www.jiji.com/jc/article?k=2026120901285&amp;g=int</link>
-      <description>【台北時事】日本の新幹線技術を世界で初めて採用した台湾高速鉄道の運営会社は９日、最新型新幹線をベースに日立製作所・東芝企業連合が製造する「Ｎ７００ＳＴ」車両を１２編成、約１２５０億円で追加購入すると発表した。発注済みの１２編成と合わせ、計２４編成を導入することになる。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120901285&amp;g=int</guid>
-      <pubDate>Wed, 09 Dec 2026 11:22:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>極右ＡｆＤ州政権が発足 「暗黒の日」「新時代」―旧東独</title>
-      <link>https://www.jiji.com/jc/article?k=2026120900381&amp;g=int</link>
-      <description>【ベルリン時事】ドイツ東部の旧東独ザクセン・アンハルト州で８日、排外的な極右政党「ドイツのための選択肢（ＡｆＤ）」のジークムント州首相率いる新政権が発足した。州レベル以上で戦後ドイツ初の極右首長の誕生に、政界では「暗黒の日だ」（国政与党トップ）と動揺が走った。敵意を向けられた移民は恐れ、現状に不満を持つ支持者は「新たな時代の幕開けだ」と歓喜した。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120900381&amp;g=int</guid>
-      <pubDate>Wed, 09 Dec 2026 12:08:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>イスラエル、１０日に新政権信任投票 ネタニヤフ氏退陣の可能性</title>
-      <link>https://www.jiji.com/jc/article?k=2026120900296&amp;g=int</link>
-      <description>【カイロ時事】イスラエルのカハナ国会議長は９日、中道政党ヤシャルのアイゼンコット党首が率いる新たな連立政権に対する国会（定数１２０）の信任投票を１０日に行う意向を示した。地元メディアが伝えた。出席議員の過半数が賛成票を投じれば、ネタニヤフ暫定政権の退陣が確定する。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026120900296&amp;g=int</guid>
-      <pubDate>Wed, 09 Dec 2026 13:31:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>道新記者勾留、３カ月延長 ロシア裁判所</title>
-      <link>https://www.jiji.com/jc/article?k=2026121000016&amp;g=int</link>
-      <description>ロシアの裁判所は９日、北海道新聞記者の勾留を３カ月延長した。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121000016&amp;g=int</guid>
-      <pubDate>Wed, 09 Dec 2026 15:25:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>道新記者、スパイ容疑否定 ロシア</title>
+      <title>道新記者の勾留３カ月延長 「私は記者」、スパイ容疑否定―ロシア裁判所</title>
       <link>https://www.jiji.com/jc/article?k=2026121000204&amp;g=int</link>
-      <description>ロシアで拘束されている北海道新聞の今井裕紀記者は９日、法廷で「私はジャーナリストであり、それ以外の何者でもない」と述べ、スパイ容疑を否定した。「妻と娘にパパは元気だとお伝えください」とも語った。</description>
+      <description>ロシア・モスクワの裁判所は９日、「スパイ容疑」で拘束されている北海道新聞の今井裕紀記者について、１２日までだった勾留期限を来年３月１３日まで３カ月延長すると決定した。出廷した今井記者は「私は北海道新聞のジャーナリストであり、それ以外の何者でもない」と訴え、容疑を否定した。</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121000204&amp;g=int</guid>
-      <pubDate>Wed, 09 Dec 2026 19:35:00 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 21:37:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ダイアナ元妃ドレスに１２億円 米競売で、過去最高額</title>
+      <link>https://www.jiji.com/jc/article?k=2026121000355&amp;g=int</link>
+      <description>【ニューヨーク時事】英国の故ダイアナ元皇太子妃が１９９４年に着た黒いカクテルドレスが９日、米ニューヨークで競売にかけられた。ドレスでは過去最高額となる約７２０万ドル（約１１億６０００万円）で落札された。競売商サザビーズが明らかにした。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121000355&amp;g=int</guid>
+      <pubDate>Wed, 09 Dec 2026 22:31:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>米ＦＢＩ長官がロシア訪問 １３年ぶり、当局者と会談</title>
+      <link>https://www.jiji.com/jc/article?k=2026121000375&amp;g=int</link>
+      <description>【ワシントン時事】米ニュースサイト「アクシオス」は９日、パテル連邦捜査局（ＦＢＩ）長官が６～８日にロシアのモスクワを訪問し、当局者と会談したと報じた。ＦＢＩ長官の訪ロは異例で、２０１３年以来１３年ぶりという。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121000375&amp;g=int</guid>
+      <pubDate>Wed, 09 Dec 2026 22:42:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>米ＦＲＢ、２会合ぶり利上げ 来年は２回上げ想定―インフレ抑制に全力</title>
+      <link>https://www.jiji.com/jc/article?k=2026121000187&amp;g=int&amp;p=20261210ax02S&amp;rel=pv</link>
+      <description>米ＦＲＢ、２会合ぶり利上げ 来年は２回上げ想定―インフレ抑制に全力</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121000187&amp;g=int&amp;p=20261210ax02S&amp;rel=pv</guid>
+      <pubDate>Wed, 09 Dec 2026 22:45:00 +0000</pubDate>
     </item>
     <item>
       <title>米ＦＲＢ、２会合ぶり利上げ 来年は２回上げ想定―インフレ抑制に全力</title>
       <link>https://www.jiji.com/jc/article?k=2026121000187&amp;g=int</link>
-      <description>【ワシントン時事】米連邦準備制度理事会（ＦＲＢ）は９日、連邦公開市場委員会（ＦＯＭＣ）で政策金利を０．２５％引き上げ、４．００～４．２５％とすることを決めた。利上げは９月以来２会合ぶり。同時に示した政策金利見通しでは来年、２回の引き上げを想定した。米イラン紛争に伴うエネルギー高や人工知能（ＡＩ）投資ブームを背景とした根強いインフレの抑制に全力を挙げる。</description>
+      <description>【ワシントン時事】米連邦準備制度理事会（ＦＲＢ）は９日、連邦公開市場委員会（ＦＯＭＣ）で政策金利を０．２５％引き上げ、４．００～４．２５％とすることを決めた。利上げは９月以来２会合ぶり。同時に示した政策金利見通しでは、来年２回の引き上げを想定した。雇用情勢は安定していることから、米イラン紛争に伴うエネルギー高や人工知能（ＡＩ）投資ブームを背景とした根強いインフレの抑制に全力を挙げる。</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121000187&amp;g=int</guid>
-      <pubDate>Wed, 09 Dec 2026 20:04:00 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 22:45:00 +0000</pubDate>
     </item>
     <item>
-      <title>カナダ中銀、０．２５％利上げ ２会合連続、インフレ抑制</title>
-      <link>https://www.jiji.com/jc/article?k=2026121000240&amp;g=int</link>
-      <description>【ニューヨーク時事】カナダ銀行（中央銀行）は９日、主要政策金利である翌日物金利の水準を０．２５％引き上げ、２．７５％にすると発表した。利上げは２会合連続で物価高を抑制する狙い。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121000240&amp;g=int</guid>
-      <pubDate>Wed, 09 Dec 2026 20:12:00 +0000</pubDate>
+      <title>ＮＹ株、ほぼ横ばい ＦＲＢの金融政策決定受け</title>
+      <link>https://www.jiji.com/jc/article?k=2026121000325&amp;g=int</link>
+      <description>【ニューヨーク時事】９日のニューヨーク株式相場は米連邦準備制度理事会（ＦＲＢ）の金融政策決定会合を受けて、ほぼ横ばいとなった。優良株で構成するダウ工業株３０種平均は前日終値比３．６３ドル安の５万０７３５．１７ドルで終了。ハイテク株中心のナスダック総合指数は３７．２８ポイント高の２万４０６３．３８で引けた。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121000325&amp;g=int</guid>
+      <pubDate>Wed, 09 Dec 2026 22:59:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ＮＹ円、１６１円台前半</title>
+      <link>https://www.jiji.com/jc/article?k=2026121000405&amp;g=int</link>
+      <description>【ニューヨーク時事】９日のニューヨーク外国為替市場では、米連邦準備制度理事会（ＦＲＢ）による利上げ決定後、米長期金利の低下を受けて、円買い・ドル売り基調が強まった。円相場は一時、１ドル＝１６１円６８銭と約４カ月ぶりの安値に下げたものの、その後は下落幅を縮小した。午後５時現在は１６１円００～１０銭と、前日同時刻比２９銭の円安・ドル高。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121000405&amp;g=int</guid>
+      <pubDate>Wed, 09 Dec 2026 23:20:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>フアンＣＥＯの年間報酬１ドルに 米エヌビディア</title>
+      <link>https://www.jiji.com/jc/article?k=2026121000407&amp;g=int</link>
+      <description>【シリコンバレー時事】米半導体大手エヌビディアは９日、フアン最高経営責任者（ＣＥＯ）の年間基本給を１ドル（約１６０円）に引き下げると明らかにした。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121000407&amp;g=int</guid>
+      <pubDate>Wed, 09 Dec 2026 23:21:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>新政権発足へ、１０日信任投票 ネタニヤフ氏退陣の公算―イスラエル</title>
+      <link>https://www.jiji.com/jc/article?k=2026121000417&amp;g=int</link>
+      <description>【カイロ時事】イスラエル国会（定数１２０）は１０日、中道政党ヤシャルのアイゼンコット党首率いる新たな連立政権に対する信任投票を行う。ヤシャルは９日、新たにユダヤ教超正統派の政党「ユダヤ教連合（ＵＴＪ）」と連立協定で合意。右派のネタニヤフ暫定政権退陣の公算が大きくなった。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121000417&amp;g=int</guid>
+      <pubDate>Wed, 09 Dec 2026 23:37:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>サウジ高層ビルへの攻撃認める エネルギー施設も―フーシ派</title>
+      <link>https://www.jiji.com/jc/article?k=2026121000424&amp;g=int</link>
+      <description>【カイロ時事】サウジアラビアの首都リヤドを象徴する高層ビル「キングダム・タワー」が９日にミサイル攻撃を受けたことについて、イエメンの親イラン武装組織フーシ派は同日、犯行を認める声明を出した。ほかにサウジ南部のハミスムシャイトとジザンにあるガス施設や発電所を含む４カ所を標的としたという。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121000424&amp;g=int</guid>
+      <pubDate>Wed, 09 Dec 2026 23:44:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>米ＦＲＢ議長、ドル高歓迎 インフレ抑制に寄与</title>
+      <link>https://www.jiji.com/jc/article?k=2026121000436&amp;g=int</link>
+      <description>【ワシントン時事】米連邦準備制度理事会（ＦＲＢ）のウォーシュ議長は９日の記者会見で、直近のドル高について「米経済に対する紛れもない信認の表れだ」と歓迎した。ドル高が輸入品価格の低下をもたらし、インフレ圧力が和らいでいるとメリットを強調。財務省が所管する為替政策にＦＲＢ議長が言及するのは異例だ。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121000436&amp;g=int</guid>
+      <pubDate>Wed, 09 Dec 2026 23:57:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ウクライナ大統領は「恩知らず」 トランプ政権批判に反発―米長官</title>
+      <link>https://www.jiji.com/jc/article?k=2026121000447&amp;g=int</link>
+      <description>【ワシントン時事】ルビオ米国務長官は９日、トランプ政権に対する批判的な発言を繰り返しているウクライナのゼレンスキー大統領を「恩知らず」と非難した。記者会見で述べた。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121000447&amp;g=int</guid>
+      <pubDate>Thu, 10 Dec 2026 00:06:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>中国車の国内販売禁止 １５年間、米下院で法案可決</title>
+      <link>https://www.jiji.com/jc/article?k=2026121000467&amp;g=int</link>
+      <description>【ワシントン時事】米下院は９日、中国系自動車メーカーが生産した車の国内販売を１５年間禁止する法案を可決した。中国勢のシェア拡大に伴い米国内の雇用が奪われ、データ収集により国家安全保障が脅かされるとの危機感が党派を超えて強まっている。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121000467&amp;g=int</guid>
+      <pubDate>Thu, 10 Dec 2026 00:25:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>米下院、つなぎ予算可決 政府閉鎖回避へ前進</title>
+      <link>https://www.jiji.com/jc/article?k=2026121000472&amp;g=int</link>
+      <description>【ワシントン時事】米議会下院は９日、２０２７会計年度（２６年１０月～２７年９月）予算について、期限を３月１９日とするつなぎ予算案を賛成多数で可決した。政府閉鎖の一部回避へ前進した形。ただ、予算以外の法案採決もセットで目指す上院との隔たりも大きく、最終的に政府閉鎖を防げるかどうか不透明感が漂っている。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121000472&amp;g=int</guid>
+      <pubDate>Thu, 10 Dec 2026 00:37:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>米韓、北朝鮮非核化目標を再確認 拡大抑止提供を約束</title>
+      <link>https://www.jiji.com/jc/article?k=2026121000492&amp;g=int</link>
+      <description>【ソウル時事】米韓両政府は、核抑止力強化を協議する「核協議グループ（ＮＣＧ）」の会合を開き、１０日に共同声明を発表した。「北朝鮮の非核化が変わることのない共通の目標だ」と再確認した。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121000492&amp;g=int</guid>
+      <pubDate>Thu, 10 Dec 2026 01:03:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>米長官、ＡＩ巡り中国と予備的対話 来週の米中首脳会談で議題に</title>
+      <link>https://www.jiji.com/jc/article?k=2026121000518&amp;g=int</link>
+      <description>【ワシントン時事】ルビオ米国務長官は９日、人工知能（ＡＩ）の危機管理を巡り、米政府が中国側と予備的対話を行ってきたと明らかにした。記者会見で「（ＡＩに対する）共通の懸念があり、取り組める分野もある」と指摘する一方、「意味のある合意が近いとは言えない」とも述べた。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121000518&amp;g=int</guid>
+      <pubDate>Thu, 10 Dec 2026 01:04:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>四半期報告書を提出 ＣＥＯ年基本給１ドルに―米エヌビディア</title>
+      <link>https://www.jiji.com/jc/article?k=2026121000338&amp;g=int</link>
+      <description>【シリコンバレー時事】米半導体大手エヌビディアは９日、２０２６年８～１０月期の財務などに関する四半期報告書（フォーム１０Ｑ）を米証券取引委員会（ＳＥＣ）に提出した。内部統制の「重大な不備」を理由に、提出が遅れていた。また、フアン最高経営責任者（ＣＥＯ）の年間基本給を１ドル（約１６０円）に引き下げると明らかにした。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121000338&amp;g=int</guid>
+      <pubDate>Thu, 10 Dec 2026 01:22:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
