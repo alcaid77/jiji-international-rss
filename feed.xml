@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 17:24:09 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:04:14 +0000</lastBuildDate>
     <item>
       <title>政府閉鎖なら日本に影響 「駐留米軍移動」、民主へ圧力―トランプ氏</title>
       <link>https://www.jiji.com/jc/article?k=2026120800214&amp;g=int</link>
@@ -38,13 +38,6 @@
       <pubDate>Wed, 09 Dec 2026 22:45:00 +0000</pubDate>
     </item>
     <item>
-      <title>米大統領の株購入禁止 法案が下院で可決</title>
-      <link>https://www.jiji.com/jc/article?k=2026121000542&amp;g=int</link>
-      <description>【ワシントン時事】米下院は９日、米大統領らによる個別株の購入を禁じる法案を可決した。トランプ大統領は、米半導体大手エヌビディアをはじめ多くの株式を保有しているほか、頻繁に売買を繰り返しており、利益相反がたびたび問題視されてきた。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121000542&amp;g=int</guid>
-      <pubDate>Thu, 10 Dec 2026 01:30:00 +0000</pubDate>
-    </item>
-    <item>
       <title>最高裁長官を初の弾劾訴追 職務停止、憲法裁が罷免判断―韓国</title>
       <link>https://www.jiji.com/jc/article?k=2026121000906&amp;g=int</link>
       <description>【ソウル時事】韓国国会は１０日、革新系与党「共に民主党」などが提出していた※（※恵の心が日）喜大・最高裁長官の弾劾訴追案を可決した。韓国で最高裁長官の弾劾訴追は初めて。※氏は可決後、記者会見し「各界で深い懸念が表明されたのに議決されたことに遺憾を表する」と述べた。</description>
@@ -64,13 +57,6 @@
       <description>【カイロ時事】イスラエル国会（定数１２０）は１０日、中道政党ヤシャルのアイゼンコット党首（６６）を首班とする新たな連立政権の信任投票を行い、賛成多数で承認した。アイゼンコット新首相の政権が発足し、ネタニヤフ暫定首相（７７）は退陣した。</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121100239&amp;g=int</guid>
       <pubDate>Fri, 11 Dec 2026 01:03:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>４選ルラ大統領に当選証書 政治不信の払拭主張―ブラジル</title>
-      <link>https://www.jiji.com/jc/article?k=2026121100639&amp;g=int</link>
-      <description>【サンパウロ時事】ブラジルの中央選管に当たる高等選挙裁判所（ＴＳＥ）は１０日、１０月の大統領選で通算４期目を決めた左派のルラ大統領（８１）に当選証書を手渡した。任期は４年で、来年１月５日に就任する。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121100639&amp;g=int</guid>
-      <pubDate>Fri, 11 Dec 2026 02:06:00 +0000</pubDate>
     </item>
     <item>
       <title>イラン「ガザの虐殺者が敗北」 ネタニヤフ氏退陣で</title>
@@ -136,13 +122,6 @@
       <pubDate>Fri, 11 Dec 2026 11:19:00 +0000</pubDate>
     </item>
     <item>
-      <title>米、ガザ和平計画進展に期待 対イスラエル世論改善は困難</title>
-      <link>https://www.jiji.com/jc/article?k=2026121101033&amp;g=int</link>
-      <description>【ワシントン時事】トランプ米政権は、イスラエルのアイゼンコット政権発足を歓迎している。トランプ大統領は、自身が主導するパレスチナ自治区ガザの和平計画に消極的だったネタニヤフ前首相が退陣したことで、計画の進展を期待しているとみられる。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121101033&amp;g=int</guid>
-      <pubDate>Fri, 11 Dec 2026 11:31:00 +0000</pubDate>
-    </item>
-    <item>
       <title>自動車大国、問われる共存 広がる分断、深まる依存―ＷＴＯ加盟２５年・中国</title>
       <link>https://www.jiji.com/jc/article?k=2026121100911&amp;g=int&amp;p=20261211ax05S&amp;rel=pv</link>
       <description>自動車大国、問われる共存 広がる分断、深まる依存―ＷＴＯ加盟２５年・中国</description>
@@ -154,6 +133,13 @@
       <link>https://www.jiji.com/jc/article?k=2026121100911&amp;g=int</link>
       <description>【北京時事】中国が世界貿易機関（ＷＴＯ）に加盟してから１１日で２５年。グローバル化を追い風に世界最大の自動車輸出国となり、世界の電気自動車（ＥＶ）の７割強を生産するまでに成長した。一方、かつて加盟を支持した米国は経済安全保障を理由に中国車の排除に動く。共存共栄を目指した貿易秩序が、根底から揺らいでいる。</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121100911&amp;g=int</guid>
+      <pubDate>Fri, 11 Dec 2026 11:31:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>米、ガザ和平計画進展に期待 対イスラエル世論改善は困難</title>
+      <link>https://www.jiji.com/jc/article?k=2026121101033&amp;g=int</link>
+      <description>【ワシントン時事】トランプ米政権は、イスラエルのアイゼンコット政権発足を歓迎している。トランプ大統領は、自身が主導するパレスチナ自治区ガザの和平計画に消極的だったネタニヤフ前首相が退陣したことで、計画の進展を期待しているとみられる。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121101033&amp;g=int</guid>
       <pubDate>Fri, 11 Dec 2026 11:31:00 +0000</pubDate>
     </item>
     <item>
@@ -176,6 +162,13 @@
       <description>【ベルリン時事】イタリア金融大手ウニクレディトがドイツ大手コメルツ銀行の議決権の過半数を握ったことが分かった。コメルツ銀が１１日明らかにした。経営統合が実現すれば、９月末時点で総資産約１兆５３００億ユーロ（約２６７兆円）と、ユーロ圏有数の巨大グループとなる。</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121101461&amp;g=int</guid>
       <pubDate>Fri, 11 Dec 2026 12:50:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ウクライナ新年停戦で合意 トランプ氏、ロシア大統領と電話会談</title>
+      <link>https://www.jiji.com/jc/article?k=2026121200179&amp;g=int</link>
+      <description>【ワシントン時事】トランプ米大統領は１１日、ロシアのプーチン大統領と電話会談し、ウクライナ紛争を巡って、年末から年始にかけての休暇中の停戦で合意したと明らかにした。ＳＮＳに投稿した。期間は１２月３１日～１月２日と１月６～８日の２回。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121200179&amp;g=int</guid>
+      <pubDate>Fri, 11 Dec 2026 20:18:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
