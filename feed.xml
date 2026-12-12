@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 01:25:07 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 05:20:22 +0000</lastBuildDate>
     <item>
       <title>政府閉鎖なら日本に影響 「駐留米軍移動」、民主へ圧力―トランプ氏</title>
       <link>https://www.jiji.com/jc/article?k=2026120800214&amp;g=int</link>
@@ -31,11 +31,11 @@
       <pubDate>Wed, 09 Dec 2026 22:45:00 +0000</pubDate>
     </item>
     <item>
-      <title>最高裁長官を初の弾劾訴追 職務停止、憲法裁が罷免判断―韓国</title>
-      <link>https://www.jiji.com/jc/article?k=2026121000906&amp;g=int</link>
-      <description>【ソウル時事】韓国国会は１０日、革新系与党「共に民主党」などが提出していた※（※恵の心が日）喜大・最高裁長官の弾劾訴追案を可決した。韓国で最高裁長官の弾劾訴追は初めて。※氏は可決後、記者会見し「各界で深い懸念が表明されたのに議決されたことに遺憾を表する」と述べた。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121000906&amp;g=int</guid>
-      <pubDate>Thu, 10 Dec 2026 12:59:00 +0000</pubDate>
+      <title>米大統領の株購入禁止 法案が下院で可決</title>
+      <link>https://www.jiji.com/jc/article?k=2026121000542&amp;g=int</link>
+      <description>【ワシントン時事】米下院は９日、米大統領らによる個別株の購入を禁じる法案を可決した。トランプ大統領は、米半導体大手エヌビディアをはじめ多くの株式を保有しているほか、頻繁に売買を繰り返しており、利益相反がたびたび問題視されてきた。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121000542&amp;g=int</guid>
+      <pubDate>Thu, 10 Dec 2026 01:30:00 +0000</pubDate>
     </item>
     <item>
       <title>自動車大国、問われる共存 広がる分断、深まる依存―ＷＴＯ加盟２５年・中国</title>
@@ -50,20 +50,6 @@
       <description>【ワシントン時事】米半導体大手エヌビディアのスパイ疑惑を巡る輸出規制への対応で批判を浴びるラトニック商務長官が、ベセント財務長官に責任を転嫁しようとしている。共和党の上院議員らに対し、同社製半導体が中国へ流出した問題で、ベセント氏を追及すべきだと訴えているという。複数の米メディアが１１日伝えた。</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121200209&amp;g=int</guid>
       <pubDate>Fri, 11 Dec 2026 21:22:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>英王子夫妻らの旅券一時閲覧可能に ６カ国の出入国システムに「欠陥」</title>
-      <link>https://www.jiji.com/jc/article?k=2026121200211&amp;g=int</link>
-      <description>【ロンドン時事】英ＢＢＣ放送は１１日、ナイジェリアなど６カ国の出入国システムに欠陥があり、多数の要人や著名人らのパスポート情報が一時閲覧可能だったと報じた。ヘンリー英王子夫妻やフランスのマクロン大統領、米オープンＡＩのアルトマン最高経営責任者（ＣＥＯ）らの情報が含まれるという。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121200211&amp;g=int</guid>
-      <pubDate>Fri, 11 Dec 2026 21:25:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>旅行者、経済効果６．５兆円 日本で、地方も増加―予約サイト大手</title>
-      <link>https://www.jiji.com/jc/article?k=2026121200234&amp;g=int</link>
-      <description>ホテル予約サイト大手「ブッキングドットコム」は１２日までに公表した報告書で、２０２５年にサイトを利用し、日本を旅行した人が約６兆５０００億円の経済効果をもたらしたとの試算を明らかにした。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121200234&amp;g=int</guid>
-      <pubDate>Fri, 11 Dec 2026 21:48:00 +0000</pubDate>
     </item>
     <item>
       <title>ＮＹ株続落、１５４ドル安 急落からの買い戻し弱く</title>
@@ -122,13 +108,6 @@
       <pubDate>Fri, 11 Dec 2026 23:19:00 +0000</pubDate>
     </item>
     <item>
-      <title>米上院、政府閉鎖回避へ前進 つなぎ予算案を採決へ</title>
-      <link>https://www.jiji.com/jc/article?k=2026121200304&amp;g=int</link>
-      <description>【ワシントン時事】米議会上院は１１日、２０２７会計年度（２６年１０月～２７年９月）予算を巡り、来年３月１９日を期限とするつなぎ予算案を採決するための動議を賛成多数で承認した。野党民主党の多くの議員も賛同。現行のつなぎ予算は１１日に失効するが、同日中にも予算案の本採決が見込まれており、政府機関の一部閉鎖回避に向けて前進した。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121200304&amp;g=int</guid>
-      <pubDate>Fri, 11 Dec 2026 23:28:00 +0000</pubDate>
-    </item>
-    <item>
       <title>退役軍人議員の降格差し止め支持 国防総省の処分「違憲」―米高裁</title>
       <link>https://www.jiji.com/jc/article?k=2026121200312&amp;g=int</link>
       <description>【ワシントン時事】米首都ワシントンの連邦高裁は１１日、米軍兵士に違法な命令に従わないよう呼び掛けた退役軍人のマーク・ケリー上院議員（民主党）に対する国防総省の階級降格処分を差し止めた２月の地裁判断を支持した。処分は言論の自由を保障する合衆国憲法に反する可能性が高いと判断した。</description>
@@ -148,6 +127,41 @@
       <description>【ニューヨーク時事】米中西部ウィスコンシン州の最大都市ミルウォーキーで１１日、男（１９）がモスク（イスラム礼拝所）の駐車場で発砲し、１人が死亡、１人が負傷した。容疑者は銃撃を目撃した人物に撃たれ、死亡した。</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121200327&amp;g=int</guid>
       <pubDate>Sat, 12 Dec 2026 00:49:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>政府閉鎖回避の見通し 米上院、つなぎ予算案可決</title>
+      <link>https://www.jiji.com/jc/article?k=2026121200304&amp;g=int</link>
+      <description>【ワシントン時事】米議会上院は１１日、２０２７会計年度（２６年１０月～２７年９月）予算を巡り、来年３月１９日を期限とするつなぎ予算案を賛成多数で可決した。現行のつなぎ予算は同日深夜に失効するが、トランプ大統領の署名を経て成立する。政府機関の一部閉鎖はぎりぎりで回避される見通しとなった。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121200304&amp;g=int</guid>
+      <pubDate>Sat, 12 Dec 2026 02:34:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>米、日本の防衛費増額方針を評価 ３．５％へ道筋「心強い」</title>
+      <link>https://www.jiji.com/jc/article?k=2026121200368&amp;g=int</link>
+      <description>【ワシントン時事】米国務省報道担当者は１１日、高市早苗首相が２０２７年度から５年間の防衛費を６６兆３０００億円程度とする方針を表明したことを受け、「日本政府が３１年に国内総生産（ＧＤＰ）比３％の支出を約束し、３５年までに３．５％に達する道筋を付けたことを心強く受け止めている」と評価するコメントを出した。時事通信の取材に応じた。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121200368&amp;g=int</guid>
+      <pubDate>Sat, 12 Dec 2026 03:36:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>対キューバ作戦「年内にも承認」 米、トルコ亡命を指導部に提案―報道</title>
+      <link>https://www.jiji.com/jc/article?k=2026121200402&amp;g=int</link>
+      <description>【ワシントン時事】米誌アトランティック（電子版）は１１日、キューバ指導部の交代を目的とした軍事作戦計画がトランプ大統領とルビオ国務長官の承認待ちの状態だと報じた。同誌は、早ければ月内にも承認される可能性があると指摘。一方で、トランプ氏が交渉の継続を選ぶ余地も残されているという。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121200402&amp;g=int</guid>
+      <pubDate>Sat, 12 Dec 2026 04:58:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>米、イランに人道支援提案 交渉再開探るも拒否―報道</title>
+      <link>https://www.jiji.com/jc/article?k=2026121200403&amp;g=int</link>
+      <description>米ニュースサイト「アクシオス」は１１日、米当局者などの話として、トランプ米政権がインフルエンザ流行で医薬品不足に直面するイランに人道支援を提案したものの、イランの精鋭軍事組織「革命防衛隊」が拒否したと報じた。米側には支援を通じて信頼醸成を図り、戦闘終結に向けた交渉再開の糸口を探る狙いがあったとみられるが、不発に終わった形だ。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121200403&amp;g=int</guid>
+      <pubDate>Sat, 12 Dec 2026 05:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ガンジス川の水配分条約失効 インドとバングラデシュ、収穫影響か</title>
+      <link>https://www.jiji.com/jc/article?k=2026121200409&amp;g=int</link>
+      <description>【ニューデリー時事】インドとバングラデシュ間でガンジス川の水配分を定めた条約が１２日、失効日を迎えた。報道によると、上流に位置するインドは流域人口の増加や気候変動を踏まえた柔軟な運用を求めている半面、バングラデシュは最低限の水量の保証を要求。条約の更新や新たな取り決めに至らないまま、有効期間である３０年がたった。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121200409&amp;g=int</guid>
+      <pubDate>Sat, 12 Dec 2026 05:16:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
