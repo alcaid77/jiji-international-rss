@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:56:14 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:54:37 +0000</lastBuildDate>
     <item>
       <title>核融合発電、ＡＩで開発加速 ３０年代半ばにも実現―米研究所</title>
       <link>https://www.jiji.com/jc/article?k=2026121900400&amp;g=int</link>
@@ -24,39 +24,11 @@
       <pubDate>Sun, 20 Dec 2026 08:23:00 +0000</pubDate>
     </item>
     <item>
-      <title>清掃員のはずが軍事訓練 比人、ロシアから救出訴え</title>
-      <link>https://www.jiji.com/jc/article?k=2026122000254&amp;g=int</link>
-      <description>【マニラ時事】清掃員などとして働くためにロシアに渡航したはずが、軍事訓練を受けていると訴えるフィリピン人が帰国を求めている。ロシアが続けるウクライナ侵攻に駆り出される恐れがあり、比政府は救出に向け、ロシア側との協議に乗り出した。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122000254&amp;g=int</guid>
-      <pubDate>Sun, 20 Dec 2026 10:01:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>新政権に大規模抗議デモ ネタニヤフ氏呼び掛け、４５人拘束―イスラエル</title>
-      <link>https://www.jiji.com/jc/article?k=2026122000374&amp;g=int</link>
-      <description>【カイロ時事】イスラエルの商都テルアビブなど各地で１９日、アイゼンコット新政権に抗議する大規模デモが行われた。ネタニヤフ前首相が呼び掛けた。一部が幹線道路を封鎖し、鉄道の運行を妨害するなどして警官隊と衝突した。警察は２０日、警官４３人が負傷し、数千人の参加者のうち４５人を拘束したと発表した。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122000374&amp;g=int</guid>
-      <pubDate>Sun, 20 Dec 2026 10:26:00 +0000</pubDate>
-    </item>
-    <item>
       <title>議員とスタッフの性的関係禁止 米上院、不祥事受け規則改正</title>
       <link>https://www.jiji.com/jc/article?k=2026122100136&amp;g=int</link>
       <description>【ワシントン時事】米上院は２０日、上院議員がスタッフと性的関係を持つことを禁じる規則改正を全会一致で承認した。違反した場合は、倫理委員会による調査や処分の対象となる可能性がある。連邦議会議員の不祥事が相次いで発覚したことを受け、再発防止策を講じるべきだとの声が上がっていた。</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122100136&amp;g=int</guid>
       <pubDate>Sun, 20 Dec 2026 21:16:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>防衛、エネルギーなど連携加速 交流４８０年、新たな「可能性」―駐日ポルトガル大使インタビュー</title>
-      <link>https://www.jiji.com/jc/article?k=2026122000264&amp;g=int</link>
-      <description>ポルトガルのジルベルト・ジェロニム駐日大使は、東京都内で時事通信とのインタビューに応じた。日本とポルトガルの関係が「戦略的パートナーシップ」に格上げされたことで、「両国は大きな可能性を秘めた（新たな）領域への道を切り開くだろう」と指摘。防衛、エネルギーを含む多分野で連携が加速することへの期待を表明した。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122000264&amp;g=int</guid>
-      <pubDate>Sun, 20 Dec 2026 22:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>米国防権限法案、廃案の公算 ６５年連続成立、イラン作戦影響</title>
-      <link>https://www.jiji.com/jc/article?k=2026122100247&amp;g=int</link>
-      <description>【ワシントン時事】米上院は２０日、２０２７会計年度（２６年１０月～２７年９月）の国防予算の大枠を決める国防権限法案について、審議入りに向けた討論終結動議を否決した。対イラン軍事作戦を巡る与野党対立が影響した。米メディアによると、同法は１９６１年以降６５年連続で成立してきたが、上院は年内の審議を事実上終えたため廃案となる公算が大きくなった。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122100247&amp;g=int</guid>
-      <pubDate>Mon, 21 Dec 2026 00:53:00 +0000</pubDate>
     </item>
     <item>
       <title>ガザで乳児死亡相次ぐ 寒さ厳しく、今冬４人目</title>
@@ -115,11 +87,53 @@
       <pubDate>Mon, 21 Dec 2026 08:44:00 +0000</pubDate>
     </item>
     <item>
-      <title>与党の一角、政権離脱表明 早期総選挙の可能性―マレーシア</title>
+      <title>マレーシア与党の一角、政権離脱表明 早期総選挙の可能性</title>
       <link>https://www.jiji.com/jc/article?k=2026122100880&amp;g=int</link>
       <description>【クアラルンプール時事】マレーシアの与党の一角を担う政党連合・国民戦線（ＢＮ）を率いるザヒド副首相は２１日、連立政権への支持を撤回し、所属する閣僚と副大臣は全員が辞任すると発表した。ＢＮの離脱により、与党は下院で過半数を維持するものの、議席を大幅に減らす見通しで、早期の議会解散・総選挙の可能性が出てきた。</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122100880&amp;g=int</guid>
       <pubDate>Mon, 21 Dec 2026 08:50:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>「欧州製」優遇、年内合意断念 日本製ＥＶ部品巡り協議継続―ＥＵ加盟国</title>
+      <link>https://www.jiji.com/jc/article?k=2026122100960&amp;g=int</link>
+      <description>【ブリュッセル時事】欧州連合（ＥＵ）議長国のアイルランドは２１日、補助金などの公的支援や公共調達で欧州製品を優遇する「産業加速法案」を巡り、加盟国間の年内合意を断念したと明らかにした。電気自動車（ＥＶ）などに使われる日本製と韓国製の部品を２０３０年まで優遇対象に加える最終修正案を提示していたが、合意に至らなかった。協議は来年１月から次期議長国を務めるリトアニアに引き継がれる。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122100960&amp;g=int</guid>
+      <pubDate>Mon, 21 Dec 2026 10:26:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>サウジの港に攻撃、犠牲者も フーシ派に報復宣言</title>
+      <link>https://www.jiji.com/jc/article?k=2026122101005&amp;g=int</link>
+      <description>【カイロ時事】サウジアラビア南部ジザンの港にある桟橋が２０日、「敵の飛翔（ひしょう）体による攻撃」を受け、出稼ぎ労働者とみられるフィリピン人１人が死亡した。サウジ当局が２１日、発表した。このほか２人が負傷し、小規模な火災が発生したという。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122101005&amp;g=int</guid>
+      <pubDate>Mon, 21 Dec 2026 10:35:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>台湾問題介入をけん制 安保文書改定で新型潜水艦警戒―中国軍</title>
+      <link>https://www.jiji.com/jc/article?k=2026122100799&amp;g=int</link>
+      <description>【北京時事】中国軍は日本の安全保障関連３文書の改定を受けて、機関紙に分析記事を掲載し、「台湾海峡や東シナ海の情勢を大げさに騒ぎ立て、自衛隊が周辺地域の問題に介入する口実をつくり出している」と非難した。台湾問題への介入をけん制した形で、長距離ミサイルを一斉発射できる新型潜水艦の建造計画に強い警戒感を示した。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122100799&amp;g=int</guid>
+      <pubDate>Mon, 21 Dec 2026 11:34:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>エジプト大統領がイスラエル首相と電話会談 中東の緊張緩和に期待</title>
+      <link>https://www.jiji.com/jc/article?k=2026122101057&amp;g=int</link>
+      <description>【カイロ時事】エジプト大統領府報道官は２１日、シシ大統領がイスラエルのアイゼンコット首相と電話会談したと発表した。会談は同日に行われた。両国の外交関係は冷え込んでおり、エジプト側が実施を直ちに公表するのは珍しい。今月１０日に首相に就任したアイゼンコット氏の下、イスラエルが中東情勢の緊張緩和に動くことへの期待の表れとみられる。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122101057&amp;g=int</guid>
+      <pubDate>Mon, 21 Dec 2026 11:38:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ＪＴと米社、買収額再引き上げ 英インペリアル拒否で６兆円、４度目提案</title>
+      <link>https://www.jiji.com/jc/article?k=2026122101089&amp;g=int</link>
+      <description>【ロンドン時事】米たばこ大手アルトリア・グループと日本たばこ産業（ＪＴ）は２１日、英同業インペリアル・ブランズに対する４度目の買収案を提示したと発表した。買収額を約２９０億ポンド（約６兆円）に引き上げた。これまでの提案は、企業価値を「著しく過小評価している」としてインペリアル側に拒否されていた。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122101089&amp;g=int</guid>
+      <pubDate>Mon, 21 Dec 2026 12:10:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>映画「デューン３」の中国公開、不透明に 主人公のチベット風衣装、スタッフ発言が物議</title>
+      <link>https://www.jiji.com/jc/article?k=2026122100712&amp;g=int</link>
+      <description>中国で３１日に公開予定の米ＳＦ映画「デューン 砂の惑星ＰＡＲＴ３」を巡り、公開の先行きが不透明になっている。主人公の衣装が中国当局が敵視するチベット仏教の最高指導者ダライ・ラマ１４世を参考にしたとデザイナーが明かしたことを受け、先行上映やイベントが相次いで中止となった。香港紙サウスチャイナ・モーニング・ポストなどが報じた。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122100712&amp;g=int</guid>
+      <pubDate>Mon, 21 Dec 2026 12:19:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
