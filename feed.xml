@@ -8,13 +8,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 12:51:52 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:45:32 +0000</lastBuildDate>
     <item>
       <title>日本の「未来の同盟」参加に含み カナダとの協力枠組み―ＥＵ</title>
       <link>https://www.jiji.com/jc/article?k=2026121601386&amp;g=int</link>
       <description>【ブリュッセル時事】欧州連合（ＥＵ）欧州委員会の報道官は１６日の記者会見で、ＥＵが１０月にカナダと立ち上げた新たな協力枠組み「未来のための同盟」に、日本が将来参加する可能性に含みを持たせた。フォンデアライエン欧州委員長と高市早苗首相は１４日に２０カ国・地域首脳会議（Ｇ２０サミット）に合わせて米南部フロリダ州マイアミで会談し、貿易や経済安全保障分野の協力を深化させることを確認した。</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026121601386&amp;g=int</guid>
       <pubDate>Wed, 16 Dec 2026 13:27:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>中国ＥＶ、開発優先に転機 格納ハンドル規制、世界に波及も―来年１月</title>
+      <link>https://www.jiji.com/jc/article?k=2026122100165&amp;g=int</link>
+      <description>【北京時事】電気自動車（ＥＶ）大国の中国で２０２７年１月から、車両の安全規制が一斉に強化される。車体に収まる「格納式ドアハンドル」の事実上の禁止や、高度な運転支援機能の制限が柱。新車投入の速さを武器に世界市場に攻勢をかける中国勢は、開発を優先する戦略からの転換を迫られ、日米欧にも影響が及びそうだ。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122100165&amp;g=int</guid>
+      <pubDate>Mon, 21 Dec 2026 05:30:00 +0000</pubDate>
     </item>
     <item>
       <title>国連、暫定総長にポラード次長 安保理が推薦決議</title>
@@ -101,13 +108,6 @@
       <pubDate>Tue, 22 Dec 2026 09:37:00 +0000</pubDate>
     </item>
     <item>
-      <title>米半導体輸出規制を批判 「不必要で賢明ではない」―オランダ首相</title>
-      <link>https://www.jiji.com/jc/article?k=2026122201116&amp;g=int</link>
-      <description>【ブリュッセル時事】オランダのイェッテン首相は２１日、半導体の輸出規制を強化する法案を米議会が可決したことを受け、「不必要で賢明ではない」と批判した。オランダ通信（ＡＮＰ）が首相報道官の話として伝えた。同法が成立すれば、同国の半導体製造装置大手ＡＳＭＬの中国事業に打撃となる恐れがある。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122201116&amp;g=int</guid>
-      <pubDate>Tue, 22 Dec 2026 10:51:00 +0000</pubDate>
-    </item>
-    <item>
       <title>セルビア爆発の関与否定 「責任押し付け」と反発―ロシア</title>
       <link>https://www.jiji.com/jc/article?k=2026122201148&amp;g=int</link>
       <description>ロシアのペスコフ大統領報道官は２２日、セルビアの軍需工場で１２日に発生した大規模爆発にロシアが関与した疑いがあるとする報道について「断固否定する」と述べた。「悪いことが起きるたびに西側の新聞はロシアに責任を押し付けている」と反発した。インタファクス通信が伝えた。</description>
@@ -120,6 +120,13 @@
       <description>【ニューヨーク時事】国連は、今年末で退任するグテレス事務総長の後任選出のめどが立たないまま、正式な事務総長不在の異例の状況で新年を迎える見通しとなった。シンクタンク「国際危機グループ」国連担当のダニエル・フォーティ氏は「選考過程の機能不全は、より大きな地政学的分断の縮図だ」と指摘する。</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122200747&amp;g=int</guid>
       <pubDate>Tue, 22 Dec 2026 11:32:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ＥＵ、米半導体規制に対抗示唆 オランダ首相も批判</title>
+      <link>https://www.jiji.com/jc/article?k=2026122201116&amp;g=int</link>
+      <description>【ブリュッセル時事】欧州連合（ＥＵ）欧州委員会の報道官は２２日の記者会見で、半導体の輸出規制を強化する法案を米議会が可決したことを受け、「ＥＵは自らの正当な利益を守るため、必要な措置を講じる用意がある」と述べ、対抗措置を示唆した。「あらゆる選択肢を排除しない」と強調する一方、米政権や議会との協議を続ける方針を示した。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122201116&amp;g=int</guid>
+      <pubDate>Tue, 22 Dec 2026 13:44:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
