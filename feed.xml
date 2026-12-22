@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 16:45:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:40:06 +0000</lastBuildDate>
     <item>
       <title>日本の「未来の同盟」参加に含み カナダとの協力枠組み―ＥＵ</title>
       <link>https://www.jiji.com/jc/article?k=2026121601386&amp;g=int</link>
@@ -22,13 +22,6 @@
       <description>【北京時事】電気自動車（ＥＶ）大国の中国で２０２７年１月から、車両の安全規制が一斉に強化される。車体に収まる「格納式ドアハンドル」の事実上の禁止や、高度な運転支援機能の制限が柱。新車投入の速さを武器に世界市場に攻勢をかける中国勢は、開発を優先する戦略からの転換を迫られ、日米欧にも影響が及びそうだ。</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122100165&amp;g=int</guid>
       <pubDate>Mon, 21 Dec 2026 05:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>国連、暫定総長にポラード次長 安保理が推薦決議</title>
-      <link>https://www.jiji.com/jc/article?k=2026122200182&amp;g=int</link>
-      <description>【ニューヨーク時事】国連安全保障理事会は２１日、来年１月からの暫定事務総長としてキャサリン・ポラード事務次長（管理戦略・政策・コンプライアンス担当）を総会に推薦する決議を採択した。拍手による全会一致。今後、総会による承認で正式に決定する。ポラード氏は南米ガイアナ出身。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122200182&amp;g=int</guid>
-      <pubDate>Mon, 21 Dec 2026 23:01:00 +0000</pubDate>
     </item>
     <item>
       <title>半導体の輸出規制強化法案、米議会を通過 日本企業も影響</title>
@@ -127,6 +120,13 @@
       <description>【ブリュッセル時事】欧州連合（ＥＵ）欧州委員会の報道官は２２日の記者会見で、半導体の輸出規制を強化する法案を米議会が可決したことを受け、「ＥＵは自らの正当な利益を守るため、必要な措置を講じる用意がある」と述べ、対抗措置を示唆した。「あらゆる選択肢を排除しない」と強調する一方、米政権や議会との協議を続ける方針を示した。</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122201116&amp;g=int</guid>
       <pubDate>Tue, 22 Dec 2026 13:44:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ｓ＆Ｐ、エヌビディア格下げ 輸出規制違反リスク</title>
+      <link>https://www.jiji.com/jc/article?k=2026122300175&amp;g=int</link>
+      <description>【ニューヨーク時事】米格付け大手Ｓ＆Ｐグローバル・レーティングは２２日、米半導体大手エヌビディアの格付けを上から３番目の「ＡＡ」から１段階下の「ＡＡマイナス」に引き下げたと発表した。企業統治の欠陥や、当局による半導体輸出規制に違反していた疑いを理由に挙げた。さらに、格付け見通しを一層の引き下げ可能性を示唆する「ネガティブ（弱含み）」に据え置いた。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122300175&amp;g=int</guid>
+      <pubDate>Tue, 22 Dec 2026 20:31:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
