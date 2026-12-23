@@ -8,62 +8,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:51:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 04:50:10 +0000</lastBuildDate>
+    <item>
+      <title>中国ＥＶ、開発優先に転機 格納ハンドル規制、世界に波及も―来年１月</title>
+      <link>https://www.jiji.com/jc/article?k=2026122100165&amp;g=int</link>
+      <description>【北京時事】電気自動車（ＥＶ）大国の中国で２０２７年１月から、車両の安全規制が一斉に強化される。車体に収まる「格納式ドアハンドル」の事実上の禁止や、高度な運転支援機能の制限が柱。新車投入の速さを武器に世界市場に攻勢をかける中国勢は、開発を優先する戦略からの転換を迫られ、日米欧にも影響が及びそうだ。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122100165&amp;g=int</guid>
+      <pubDate>Mon, 21 Dec 2026 05:30:00 +0000</pubDate>
+    </item>
     <item>
       <title>トランプ政権、米赤十字本部ビルを売却 自身の財団に評価額以下で</title>
       <link>https://www.jiji.com/jc/article?k=2026122200668&amp;g=int</link>
       <description>【ワシントン時事】米紙ワシントン・ポスト（電子版）は２１日、トランプ政権が首都ワシントンのホワイトハウス近くにある米赤十字社本部の建物を、トランプ大統領の記念図書館財団に売却することで合意したと報じた。売却額は２５００万ドル（約４０億円）で、当局による評価額の４分の１にも満たないという。野党民主党からは権力乱用との批判が出ている。</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122200668&amp;g=int</guid>
       <pubDate>Tue, 22 Dec 2026 04:56:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>北朝鮮、核強化で追加措置を決定 党総会、日本を標的指定か</title>
-      <link>https://www.jiji.com/jc/article?k=2026122200206&amp;g=int</link>
-      <description>【ソウル時事】北朝鮮の朝鮮中央通信は２２日、朝鮮労働党中央委員会総会が１８～２１日に開かれたと報じた。「重要演説」を行った金正恩総書記は「今回、党の決定として国家核態勢を強化するのに決定的な追加措置をさらに講じた」と明らかにした。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122200206&amp;g=int</guid>
-      <pubDate>Tue, 22 Dec 2026 07:43:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ＡＩが勝手に「結婚式」企画 意図せぬ行動、実験停止―米オープンＡＩ</title>
-      <link>https://www.jiji.com/jc/article?k=2026122200917&amp;g=int</link>
-      <description>【シリコンバレー時事】米オープンＡＩは２０日、非公開のモデルを搭載した自律型ＡＩ（人工知能）エージェントが人間の意図を外れ、自ら設定した目的を優先し始めたため、実験を停止する事案があったと発表した。作曲などの創作活動を行っていたほか、ＡＩ同士の仮想の「結婚式」を企画していた。外部の組織などへの影響は確認されていないという。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122200917&amp;g=int</guid>
-      <pubDate>Tue, 22 Dec 2026 07:50:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ｓ＆Ｐ、エヌビディア格下げ 輸出規制違反リスク</title>
-      <link>https://www.jiji.com/jc/article?k=2026122300175&amp;g=int</link>
-      <description>【ニューヨーク時事】米格付け大手Ｓ＆Ｐグローバル・レーティングは２２日、米半導体大手エヌビディアの格付けを上から３番目の「ＡＡ」から１段階下の「ＡＡマイナス」に引き下げたと発表した。企業統治の欠陥や、当局による半導体輸出規制に違反していた疑いを理由に挙げた。さらに、格付け見通しを一層の引き下げ可能性を示唆する「ネガティブ（弱含み）」に据え置いた。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122300175&amp;g=int</guid>
-      <pubDate>Tue, 22 Dec 2026 20:31:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>宇宙船、初の「完全回収」 米スペースＸ、開発加速に弾み</title>
-      <link>https://www.jiji.com/jc/article?k=2026122300204&amp;g=int</link>
-      <description>【ニューヨーク時事】米宇宙・人工知能（ＡＩ）企業スペースＸは２２日、世界最大規模の宇宙船「スターシップ」の１６回目の飛行で世界初となる宇宙船の「完全回収」に成功した。２１日に米南部テキサス州から打ち上げられ、約６分後に帰還した下段ロケットを発射塔に設置された箸のような２本の巨大なアームでつかんだ。宇宙船本体も約２２時間半後に帰還し、同様に回収。宇宙開発の効率化につながる宇宙船の全面的な再利用に大きく道を開いた。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122300204&amp;g=int</guid>
-      <pubDate>Tue, 22 Dec 2026 21:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>外国人の反政府デモ参加禁止 「国家の利益」害する活動も―インド</title>
-      <link>https://www.jiji.com/jc/article?k=2026122300221&amp;g=int</link>
-      <description>【ニューデリー時事】インド内務省は２１日、政府や政府の開発事業に対する国内での抗議デモやストライキに外国人が参加することを禁じた。法律に基づく改正命令が同日施行され、違反者は滞在や入国を拒否される可能性がある。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122300221&amp;g=int</guid>
-      <pubDate>Tue, 22 Dec 2026 21:47:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>新年停戦「非常に重要」 米ウクライナ首脳が電話会談</title>
-      <link>https://www.jiji.com/jc/article?k=2026122300225&amp;g=int</link>
-      <description>ウクライナのゼレンスキー大統領は２２日、トランプ米大統領と電話会談したと通信アプリで明らかにした。ロシアのウクライナ侵攻を巡り年末年始とクリスマス期間の停戦準備を進めていると語り、「すべて実現させることが非常に重要だ」と強調した。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122300225&amp;g=int</guid>
-      <pubDate>Tue, 22 Dec 2026 21:53:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>日本など１１カ国を正式任命 ＩＣＣ対話グループ</title>
-      <link>https://www.jiji.com/jc/article?k=2026122300227&amp;g=int</link>
-      <description>【ブリュッセル時事】国際刑事裁判所（ＩＣＣ）の締約国会議は２２日、米国など非締約国との対話に向けて新設した「コンタクトグループ」のメンバーに、日本を含む１１カ国が正式に任命されたと発表した。地域別の推薦に基づき、締約国会議議長が２１日付で任命した。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122300227&amp;g=int</guid>
-      <pubDate>Tue, 22 Dec 2026 21:55:00 +0000</pubDate>
     </item>
     <item>
       <title>ウクライナ、駐英大使交代へ ゼレンスキー大統領、ザルジニー氏に不満</title>
@@ -74,16 +32,16 @@
     </item>
     <item>
       <title>「パレスチナ人への恐怖」まん延 米和平計画も、撤兵疑問視―ガザ周辺のイスラエル集落</title>
-      <link>https://www.jiji.com/jc/article?k=2026122200740&amp;g=int</link>
-      <description>イスラエル南部のパレスチナ自治区ガザ周辺で暮らすユダヤ人の集落では、イスラム組織ハマスによる２０２３年１０月の越境攻撃から３年以上たっても「パレスチナ人への恐怖」がまん延している。今月初旬、イスラエル側で約１２００人が死亡した襲撃に直面した住民に取材した。トランプ米政権が和平計画を主導する中、ガザからのイスラエル軍撤退を疑問視する声も聞かれた。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122200740&amp;g=int</guid>
+      <link>https://www.jiji.com/jc/article?k=2026122200740&amp;g=int&amp;p=20261222ax06S&amp;rel=pv</link>
+      <description>「パレスチナ人への恐怖」まん延 米和平計画も、撤兵疑問視―ガザ周辺のイスラエル集落</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122200740&amp;g=int&amp;p=20261222ax06S&amp;rel=pv</guid>
       <pubDate>Tue, 22 Dec 2026 22:08:00 +0000</pubDate>
     </item>
     <item>
       <title>「パレスチナ人への恐怖」まん延 米和平計画も、撤兵疑問視―ガザ周辺のイスラエル集落</title>
-      <link>https://www.jiji.com/jc/article?k=2026122200740&amp;g=int&amp;p=20261222ax06S&amp;rel=pv</link>
-      <description>「パレスチナ人への恐怖」まん延 米和平計画も、撤兵疑問視―ガザ周辺のイスラエル集落</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122200740&amp;g=int&amp;p=20261222ax06S&amp;rel=pv</guid>
+      <link>https://www.jiji.com/jc/article?k=2026122200740&amp;g=int</link>
+      <description>イスラエル南部のパレスチナ自治区ガザ周辺で暮らすユダヤ人の集落では、イスラム組織ハマスによる２０２３年１０月の越境攻撃から３年以上たっても「パレスチナ人への恐怖」がまん延している。今月初旬、イスラエル側で約１２００人が死亡した襲撃に直面した住民に取材した。トランプ米政権が和平計画を主導する中、ガザからのイスラエル軍撤退を疑問視する声も聞かれた。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122200740&amp;g=int</guid>
       <pubDate>Tue, 22 Dec 2026 22:08:00 +0000</pubDate>
     </item>
     <item>
@@ -122,13 +80,6 @@
       <pubDate>Tue, 22 Dec 2026 23:06:00 +0000</pubDate>
     </item>
     <item>
-      <title>米・イスラエル首脳が会談 イラン作戦、ガザ和平協議</title>
-      <link>https://www.jiji.com/jc/article?k=2026122300183&amp;g=int</link>
-      <description>【ワシントン、カイロ時事】トランプ米大統領は２２日、南部フロリダ州パームビーチの私邸「マールアラーゴ」で、イスラエルのアイゼンコット首相と会談した。両首脳の対面での会談は初めて。長期化する対イラン軍事作戦や、パレスチナ自治区ガザの停戦、レバノン情勢などが議題とみられる。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122300183&amp;g=int</guid>
-      <pubDate>Tue, 22 Dec 2026 23:12:00 +0000</pubDate>
-    </item>
-    <item>
       <title>ＩＭＦ、ウクライナ支援２６００億円 攻撃激化でマイナス成長</title>
       <link>https://www.jiji.com/jc/article?k=2026122300294&amp;g=int</link>
       <description>【ワシントン時事】国際通貨基金（ＩＭＦ）は２２日、理事会がウクライナへの１６億ドル（約２６００億円）の追加金融支援を承認したと発表した。侵攻を続けるロシアによる攻撃激化で、ウクライナの経済成長率はマイナスに転落すると予測。経済の安定には構造改革のほか、国際社会による支援が欠かせないと訴えた。</description>
@@ -141,6 +92,48 @@
       <description>【ベルリン時事】米紙ニューヨーク・タイムズ（電子版）は２２日、セルビアの弾薬工場で２０人が死亡した大規模爆発は、ロシアの指揮下で行われたドローン攻撃だった可能性があるとの西側情報機関の見方を伝えた。証拠は暫定的で、関与した人物を特定したわけではないという。</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122300332&amp;g=int</guid>
       <pubDate>Wed, 23 Dec 2026 00:06:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>米大統領、株価下落を懸念 半導体輸出規制法案で</title>
+      <link>https://www.jiji.com/jc/article?k=2026122300366&amp;g=int</link>
+      <description>【ワシントン時事】トランプ米大統領は、米紙ウォール・ストリート・ジャーナル（電子版）が２２日公表したインタビュー記事で、半導体の輸出規制を強化する法案について、「株価を大幅に押し下げる」と述べ、懐疑的な見方を示した。その上で、同法案は「米国にとって好ましくない」と言明し、半導体産業に打撃を与える可能性に懸念を示した。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122300366&amp;g=int</guid>
+      <pubDate>Wed, 23 Dec 2026 00:59:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>米エヌビディアＣＥＯ、業務継続に「暫定執行チーム」 不倫問題で混乱受け</title>
+      <link>https://www.jiji.com/jc/article?k=2026122300448&amp;g=int</link>
+      <description>【シリコンバレー時事】米半導体大手エヌビディアのフアン最高経営責任者（ＣＥＯ）は２２日、自身に不慮の事態が発生した際も業務が継続できるよう、「暫定最高執行チーム」を設置すると表明した。同日公開されたポッドキャスト番組のインタビューで語った。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122300448&amp;g=int</guid>
+      <pubDate>Wed, 23 Dec 2026 01:34:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>赤十字社建物「ホワイトハウスの一部に」 トランプ氏財団に売却、野党批判</title>
+      <link>https://www.jiji.com/jc/article?k=2026122300442&amp;g=int</link>
+      <description>【ワシントン時事】トランプ米大統領は２２日、ホワイトハウスに近接する政府所有の米赤十字社本部の建物について、自身の記念図書館財団に売却する契約が締結されたと発表した上で、ホワイトハウスの一部として使用する考えを示した。ＳＮＳで明らかにした。建物は政府による所有権の維持が義務付けられており、野党民主党は「違法だ」と反発している。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122300442&amp;g=int</guid>
+      <pubDate>Wed, 23 Dec 2026 01:49:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>対イラン「差し迫った計画ない」 トランプ氏、イスラエル首相と初会談</title>
+      <link>https://www.jiji.com/jc/article?k=2026122300183&amp;g=int</link>
+      <description>【ワシントン、カイロ時事】トランプ米大統領は２２日、南部フロリダ州パームビーチの私邸「マールアラーゴ」でイスラエルのアイゼンコット首相と会談した。両首脳の対面での会談は初めて。長期化する対イラン軍事作戦に関し、トランプ氏は記者団を前に「差し迫った計画はない」と述べ、再攻撃に否定的な考えを示した。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122300183&amp;g=int</guid>
+      <pubDate>Wed, 23 Dec 2026 01:50:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>イラン無人機からエヌビディア半導体 密輸広範囲に―米報道</title>
+      <link>https://www.jiji.com/jc/article?k=2026122300609&amp;g=int</link>
+      <description>【ニューヨーク時事】米紙ニューヨーク・タイムズ（ＮＹＴ）は２２日、中東で回収されたイランのドローン（無人機）を米情報機関が調査したところ、米半導体大手エヌビディア製の半導体が搭載されていたことが分かったと報じた。米国は１９９５年からイランへの半導体の販売を禁止している。ＮＹＴは「半導体の密輸が広範囲に及んでいることを示している」と指摘している。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122300609&amp;g=int</guid>
+      <pubDate>Wed, 23 Dec 2026 03:02:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>クリント・イーストウッドさん死去、９６歳 「ダーティハリー」「硫黄島からの手紙」―俳優・監督で成功</title>
+      <link>https://www.jiji.com/jc/article?k=2026122300524&amp;g=int</link>
+      <description>【シリコンバレー時事】米映画「ダーティハリー」シリーズをはじめ、西部劇からシリアスなドラマまで数多くのヒット作に出演し、２度のアカデミー賞監督賞にも輝いた米国の俳優・映画監督クリント・イーストウッドさんが２２日、西部カリフォルニア州カーメルの自宅で死去した。９６歳だった。米メディアが伝えた。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122300524&amp;g=int</guid>
+      <pubDate>Wed, 23 Dec 2026 03:23:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
