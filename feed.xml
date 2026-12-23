@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 12:52:24 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 16:45:19 +0000</lastBuildDate>
     <item>
       <title>中国ＥＶ、開発優先に転機 格納ハンドル規制、世界に波及も―来年１月</title>
       <link>https://www.jiji.com/jc/article?k=2026122100165&amp;g=int</link>
@@ -22,20 +22,6 @@
       <description>「パレスチナ人への恐怖」まん延 米和平計画も、撤兵疑問視―ガザ周辺のイスラエル集落</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122200740&amp;g=int&amp;p=20261222ax06S&amp;rel=pv</guid>
       <pubDate>Tue, 22 Dec 2026 22:08:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>米大統領、株価下落を懸念 半導体輸出規制法案で</title>
-      <link>https://www.jiji.com/jc/article?k=2026122300366&amp;g=int</link>
-      <description>【ワシントン時事】トランプ米大統領は、米紙ウォール・ストリート・ジャーナル（電子版）が２２日公表したインタビュー記事で、半導体の輸出規制を強化する法案について、「株価を大幅に押し下げる」と述べ、懐疑的な見方を示した。その上で、同法案は「米国にとって好ましくない」と言明し、半導体産業に打撃を与える可能性に懸念を示した。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122300366&amp;g=int</guid>
-      <pubDate>Wed, 23 Dec 2026 00:59:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>米エヌビディアＣＥＯ、業務継続に「暫定執行チーム」 不倫問題で混乱受け</title>
-      <link>https://www.jiji.com/jc/article?k=2026122300448&amp;g=int</link>
-      <description>【シリコンバレー時事】米半導体大手エヌビディアのフアン最高経営責任者（ＣＥＯ）は２２日、自身に不慮の事態が発生した際も業務が継続できるよう、「暫定最高執行チーム」を設置すると表明した。同日公開されたポッドキャスト番組のインタビューで語った。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122300448&amp;g=int</guid>
-      <pubDate>Wed, 23 Dec 2026 01:34:00 +0000</pubDate>
     </item>
     <item>
       <title>赤十字社建物「ホワイトハウスの一部に」 トランプ氏財団に売却、野党批判</title>
@@ -129,11 +115,25 @@
       <pubDate>Wed, 23 Dec 2026 11:36:00 +0000</pubDate>
     </item>
     <item>
+      <title>１１月の米物価、前年比３．８％上昇 インフレ依然根強く</title>
+      <link>https://www.jiji.com/jc/article?k=2026122301290&amp;g=int</link>
+      <description>【ワシントン時事】米商務省が２３日発表した１１月の個人消費支出（ＰＣＥ）物価指数は、前年同月比３．８％上昇した。米イラン紛争に伴うエネルギー高の影響は一服し、伸びは前月（３．９％＝上方修正）から鈍化。減速は７月以来４カ月ぶりとなった。ただ、市場予想（３．７％）を上回り、人工知能（ＡＩ）ブームを背景とした投資活発化などに伴うインフレ圧力は依然根強い。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122301290&amp;g=int</guid>
+      <pubDate>Wed, 23 Dec 2026 14:34:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>米ＧＤＰ、確定値４．３％増 改定値と変わらず―７～９月期</title>
+      <link>https://www.jiji.com/jc/article?k=2026122301346&amp;g=int</link>
+      <description>【ワシントン時事】米商務省が２３日発表した７～９月期の実質ＧＤＰ（国内総生産）確定値は、季節調整済み年率換算で前期比４．３％増だった。改定値からの修正はなく、経済の堅調さが保たれた。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122301346&amp;g=int</guid>
+      <pubDate>Wed, 23 Dec 2026 14:35:00 +0000</pubDate>
+    </item>
+    <item>
       <title>中国、レアアース輸出規制強化検討 米半導体規制に対抗―報道</title>
       <link>https://www.jiji.com/jc/article?k=2026122301242&amp;g=int</link>
       <description>【北京時事】ロイター通信は２３日、中国政府がレアアース（希土類）の輸出規制強化を検討していると報じた。全面的な輸出禁止も選択肢に入っているという。米連邦議会が人工知能（ＡＩ）向け先端半導体や半導体製造装置の対中輸出規制を強化する法案を可決したことへの対抗措置。米中貿易戦争の「休戦」期限が来年１月１０日に迫る中、ハイテク覇権を巡る米中の攻防が一段と激しさを増している。</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122301242&amp;g=int</guid>
-      <pubDate>Wed, 23 Dec 2026 12:07:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 14:42:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
