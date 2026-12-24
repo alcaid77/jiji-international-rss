@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 04:51:06 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:53:32 +0000</lastBuildDate>
     <item>
       <title>日本の「未来の同盟」参加に含み カナダとの協力枠組み―ＥＵ</title>
       <link>https://www.jiji.com/jc/article?k=2026121601386&amp;g=int</link>
@@ -22,13 +22,6 @@
       <description>「パレスチナ人への恐怖」まん延 米和平計画も、撤兵疑問視―ガザ周辺のイスラエル集落</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122200740&amp;g=int&amp;p=20261222ax06S&amp;rel=pv</guid>
       <pubDate>Tue, 22 Dec 2026 22:08:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>クリント・イーストウッドさん死去、９６歳 「ダーティハリー」「硫黄島からの手紙」―俳優・監督で成功</title>
-      <link>https://www.jiji.com/jc/article?k=2026122300524&amp;g=int</link>
-      <description>【シリコンバレー時事】米映画「ダーティハリー」シリーズをはじめ、西部劇からシリアスなドラマまで数多くのヒット作に出演し、２度のアカデミー賞監督賞にも輝いた米国の俳優・映画監督クリント・イーストウッドさんが２２日、西部カリフォルニア州カーメルの自宅で死去した。９６歳だった。米メディアが伝えた。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122300524&amp;g=int</guid>
-      <pubDate>Wed, 23 Dec 2026 03:23:00 +0000</pubDate>
     </item>
     <item>
       <title>トランプ氏、対キューバ作戦「差し迫っていない」 「兵器」保有なら対応も</title>
@@ -45,27 +38,6 @@
       <pubDate>Wed, 23 Dec 2026 10:04:00 +0000</pubDate>
     </item>
     <item>
-      <title>１１月の米物価、前年比３．８％上昇 インフレ依然根強く</title>
-      <link>https://www.jiji.com/jc/article?k=2026122301290&amp;g=int</link>
-      <description>【ワシントン時事】米商務省が２３日発表した１１月の個人消費支出（ＰＣＥ）物価指数は、前年同月比３．８％上昇した。米イラン紛争に伴うエネルギー高の影響は一服し、伸びは前月（３．９％＝上方修正）から鈍化。減速は７月以来４カ月ぶりとなった。ただ、市場予想（３．７％）を上回り、人工知能（ＡＩ）ブームを背景とした投資活発化などに伴うインフレ圧力は依然根強い。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122301290&amp;g=int</guid>
-      <pubDate>Wed, 23 Dec 2026 14:34:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>米ＧＤＰ、確定値４．３％増 改定値と変わらず―７～９月期</title>
-      <link>https://www.jiji.com/jc/article?k=2026122301346&amp;g=int</link>
-      <description>【ワシントン時事】米商務省が２３日発表した７～９月期の実質ＧＤＰ（国内総生産）確定値は、季節調整済み年率換算で前期比４．３％増だった。改定値からの修正はなく、経済の堅調さが保たれた。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122301346&amp;g=int</guid>
-      <pubDate>Wed, 23 Dec 2026 14:35:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>中国、レアアース輸出規制強化検討 米半導体規制に対抗―報道</title>
-      <link>https://www.jiji.com/jc/article?k=2026122301242&amp;g=int</link>
-      <description>【北京時事】ロイター通信は２３日、中国政府がレアアース（希土類）の輸出規制強化を検討していると報じた。全面的な輸出禁止も選択肢に入っているという。米連邦議会が人工知能（ＡＩ）向け先端半導体や半導体製造装置の対中輸出規制を強化する法案を可決したことへの対抗措置。米中貿易戦争の「休戦」期限が来年１月１０日に迫る中、ハイテク覇権を巡る米中の攻防が一段と激しさを増している。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122301242&amp;g=int</guid>
-      <pubDate>Wed, 23 Dec 2026 14:42:00 +0000</pubDate>
-    </item>
-    <item>
       <title>ＪＴと米社が「最終」買収案 ６．２兆円、英インペリアルに</title>
       <link>https://www.jiji.com/jc/article?k=2026122400161&amp;g=int</link>
       <description>【ロンドン時事】米たばこ大手アルトリア・グループと日本たばこ産業（ＪＴ）は２３日、英同業大手インペリアル・ブランズに対し、５度目となる買収案を提示したと発表した。「最善かつ最終の提案」として、買収額を３０２億ポンド（約６兆２０００億円）に引き上げた。</description>
@@ -73,67 +45,11 @@
       <pubDate>Wed, 23 Dec 2026 20:40:00 +0000</pubDate>
     </item>
     <item>
-      <title>来春投票、１週間前倒し メーデーの混乱懸念―仏大統領選</title>
-      <link>https://www.jiji.com/jc/article?k=2026122400167&amp;g=int</link>
-      <description>【パリ時事】フランス大統領府は２３日、２０２７年の大統領選挙第１回投票の日程を４月１８日から同１１日に、上位２人の決選投票を５月２日から４月２５日に各１週間早めると発表した。決選を５月２日に実施すると前日のメーデーに混乱が生じる恐れがあり、マクロン大統領が政府に再検討を指示していた。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122400167&amp;g=int</guid>
-      <pubDate>Wed, 23 Dec 2026 20:55:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ＮＹ株反発、３２５ドル高 ５万ドル回復、半導体株に買い</title>
-      <link>https://www.jiji.com/jc/article?k=2026122400198&amp;g=int</link>
-      <description>【ニューヨーク時事】２３日のニューヨーク株式相場は、米エヌビディアなど半導体株を中心に買われ、反発した。優良株で構成するダウ工業株３０種平均は前日終値比３２５．２３ドル高の５万０１０６．４６ドルと、２週間ぶりに５万ドル台を回復して終了。ハイテク株中心のナスダック総合指数は２８２．９８ポイント高の２万５０２８．９６で引けた。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122400198&amp;g=int</guid>
-      <pubDate>Wed, 23 Dec 2026 22:08:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>クリスマス停戦発効 トランプ氏仲介、維持不透明―ウクライナ</title>
-      <link>https://www.jiji.com/jc/article?k=2026122400177&amp;g=int</link>
-      <description>ロシアのウクライナ侵攻を巡り、モスクワ時間２４日午前０時１分（日本時間同６時１分）、クリスマスに合わせた４８時間の停戦が発効した。トランプ米大統領の仲介で合意した３回にわたる停戦の１回目。ロシアとウクライナ双方は攻撃を全面的に停止するが、「違反には報復する」とも表明しており、停戦を維持できるかは不透明だ。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122400177&amp;g=int</guid>
-      <pubDate>Wed, 23 Dec 2026 22:31:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>不条理、静かに向き合う 「タフガイ」から巨匠へ―イーストウッドさん死去</title>
-      <link>https://www.jiji.com/jc/article?k=2026122301027&amp;g=int</link>
-      <description>西部劇や刑事ドラマでタフガイを演じ、銀幕のアクションスターとして鳴らしたクリント・イーストウッドさん。４０代に入ってからは監督、制作に活動の幅を広げ、社会の不条理に静かに向き合い続けた。作品は高く評価され、米アカデミー賞を４回受賞した巨匠でもあった。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122301027&amp;g=int</guid>
-      <pubDate>Wed, 23 Dec 2026 22:45:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>「誰より格好良かった」 イーストウッドさん死去悼む―トランプ米大統領</title>
-      <link>https://www.jiji.com/jc/article?k=2026122400239&amp;g=int</link>
-      <description>【ワシントン時事】トランプ米大統領は２３日、俳優・映画監督クリント・イーストウッドさんが死去したことを受け「誰よりも格好良かった」としのび、功績をたたえた。自身のＳＮＳに投稿した。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122400239&amp;g=int</guid>
-      <pubDate>Wed, 23 Dec 2026 22:47:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ＮＹ円、１６１円台後半</title>
-      <link>https://www.jiji.com/jc/article?k=2026122400241&amp;g=int</link>
-      <description>【ニューヨーク時事】２３日のニューヨーク外国為替市場では、クリスマス休暇を控えて積極的な商いが手控えられる中、円相場は１ドル＝１６１円台後半で推移した。午後５時現在は１６１円７８～８８銭と、前日同時刻比１４銭の円安・ドル高。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122400241&amp;g=int</guid>
-      <pubDate>Wed, 23 Dec 2026 22:50:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>セルビア新首相候補に元中銀総裁 学生勢力、来月政権発足へ</title>
-      <link>https://www.jiji.com/jc/article?k=2026122400246&amp;g=int</link>
-      <description>【ベルリン時事】セルビアのチュピッチ暫定大統領は２３日、次期首相候補として、１０月の総選挙で勝利した新興政治勢力「学生リスト」のショシュキッチ元中央銀行総裁を提案した。現地メディアが伝えた。学生リストは議会で過半数を占めており、１月中旬にも議会の承認を経て新政権が発足する見通しだ。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122400246&amp;g=int</guid>
-      <pubDate>Wed, 23 Dec 2026 23:04:00 +0000</pubDate>
-    </item>
-    <item>
       <title>水道水がＰＦＡＳ汚染、沖縄で影響１８０万人か 米大報告書</title>
       <link>https://www.jiji.com/jc/article?k=2026122400267&amp;g=int</link>
       <description>【ニューヨーク時事】米ブラウン大は２３日までに、沖縄県内で有機フッ素化合物「ＰＦＡＳ」に汚染された水道水を飲むなどした人が、住民や米軍関係者含めて少なくとも推計約１８０万人に上るとする報告書を公表した。発がん性などが指摘されるＰＦＡＳは泡消火剤に含まれ、米軍基地周辺でたびたび高濃度で検出されてきた。</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122400267&amp;g=int</guid>
       <pubDate>Wed, 23 Dec 2026 23:55:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>米中貿易休戦、半年延長 ７月まで、対立回避へ猶予―ベセント米財務長官</title>
-      <link>https://www.jiji.com/jc/article?k=2026122400190&amp;g=int</link>
-      <description>【ワシントン時事】ベセント米財務長官は２３日、中国との貿易戦争の休戦期間を半年延長することで合意したとＸ（旧ツイッター）で表明した。来年１月１０日に期限が迫っていたが、７月１０日まで延ばす。米エヌビディア製の半導体が中国に流出した疑惑を受け、米議会は対中強硬姿勢を強めている。両国間に緊張が走っているが、猶予期間を設けて緩和を図りたい考えだ。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122400190&amp;g=int</guid>
-      <pubDate>Thu, 24 Dec 2026 00:44:00 +0000</pubDate>
     </item>
     <item>
       <title>国連、暫定総長にポラード氏任命 初の女性トップ、来月誕生</title>
@@ -148,6 +64,90 @@
       <description>【ニューヨーク時事】米宇宙・人工知能（ＡＩ）企業スペースＸは２３日、ウクライナが利用している同社の衛星通信を巡り、ドローン戦での利用は「契約違反だ」とする声明を発表した。１０月に通信が制限され、ウクライナの軍事活動に支障が出たとされる問題に公式に見解を示した。</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122400452&amp;g=int</guid>
       <pubDate>Thu, 24 Dec 2026 02:12:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>米中貿易休戦、半年延長 ７月まで、対立回避へ猶予―ベセント米財務長官</title>
+      <link>https://www.jiji.com/jc/article?k=2026122400190&amp;g=int</link>
+      <description>【ワシントン、北京時事】ベセント米財務長官は２３日、中国との貿易戦争の休戦期間を半年延長することで合意したとＸ（旧ツイッター）で表明した。来年１月１０日に期限が迫っていたが、７月１０日まで延ばす。米エヌビディア製の半導体が中国に流出した疑惑を受け、米議会は対中強硬姿勢を強めている。両国間に緊張が走っているが、猶予期間を設けて緩和を図りたい考えだ。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122400190&amp;g=int</guid>
+      <pubDate>Thu, 24 Dec 2026 04:47:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>前大統領の無罪確定 世論調査巡る政治資金法違反―韓国最高裁</title>
+      <link>https://www.jiji.com/jc/article?k=2026122400651&amp;g=int</link>
+      <description>【ソウル時事】韓国最高裁は２４日、前大統領の尹錫悦被告が政治資金法違反罪に問われた裁判で、特別検察官の上告を棄却した。二審の無罪判決が確定した。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122400651&amp;g=int</guid>
+      <pubDate>Thu, 24 Dec 2026 05:09:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>「憲政秩序守る」と抗議拡大 最高裁長官弾劾に学生反発―韓国</title>
+      <link>https://www.jiji.com/jc/article?k=2026122400204&amp;g=int</link>
+      <description>【ソウル時事】韓国の革新系与党「共に民主党」が主導した※（※恵の心が日）喜大・最高裁長官の弾劾訴追を受け、学生の抗議運動が広がっている。２３日午後には、全国の大学が参加する総学生会がソウルで集会を開催。「憲政秩序を守ろう」と声を上げ、国会までデモ行進した。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122400204&amp;g=int</guid>
+      <pubDate>Thu, 24 Dec 2026 05:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>高収入求めロシア、一転戦場に タイ人家族ら救出訴え</title>
+      <link>https://www.jiji.com/jc/article?k=2026122400231&amp;g=int</link>
+      <description>【バンコク時事】高収入の仕事に引かれ夫や父親がロシアに渡ったものの、ウクライナとの戦闘に送り込まれたと訴えるケースがタイで相次いでいる。家族らは２３日、タイ外務省を訪れ、シーハサック副首相兼外相に救出を訴えた。同省によると、志願者も含めて４０人を超える男性の戦闘参加を確認しており、うち１人が死亡、１人が行方不明という。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122400231&amp;g=int</guid>
+      <pubDate>Thu, 24 Dec 2026 05:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>フィリピン副大統領に元コメディアンのソット上院議員 支持回復狙う</title>
+      <link>https://www.jiji.com/jc/article?k=2026122400665&amp;g=int</link>
+      <description>【マニラ時事】フィリピンで２４日、説明のつかない資産保有を巡る弾劾裁判で罷免されたサラ・ドゥテルテ前副大統領の後任として、ビセンテ・ソット上院議員（７８）が就任した。現地メディアは、元コメディアンで知名度が高い同氏の起用により、低迷するマルコス政権の支持率を回復させる狙いがあるという見方を伝えた。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122400665&amp;g=int</guid>
+      <pubDate>Thu, 24 Dec 2026 05:33:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>元妻に財産分与１１００億円 ＳＫ会長の「世紀の離婚」確定―韓国最高裁</title>
+      <link>https://www.jiji.com/jc/article?k=2026122400702&amp;g=int</link>
+      <description>【ソウル時事】韓国最高裁は２４日、崔泰源・ＳＫグループ会長の離婚を巡る財産分与訴訟で上告を棄却した。崔氏が元妻で盧泰愚元大統領の娘、盧素英氏に９４４０億ウォン（約１１４０億円）を支払うよう命じた高裁判決が確定した。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122400702&amp;g=int</guid>
+      <pubDate>Thu, 24 Dec 2026 06:09:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ＭＩＧＡ、重要鉱物開発促進へ保証拡大 民間投資呼び込み―山本長官</title>
+      <link>https://www.jiji.com/jc/article?k=2026122400718&amp;g=int</link>
+      <description>世界銀行グループの多国間投資保証機関（ＭＩＧＡ）の山本力長官はインタビューに応じ、途上国による重要鉱物の開発を促進するため、投融資保証の拡大に意欲を示した。ＭＩＧＡの保証を活用することで民間投資を呼び込み、「公正な形で開発を進め、雇用の創出につなげていく」と強調した。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122400718&amp;g=int</guid>
+      <pubDate>Thu, 24 Dec 2026 06:22:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>韓国軍が竹島防衛訓練 日本政府は抗議</title>
+      <link>https://www.jiji.com/jc/article?k=2026122400733&amp;g=int</link>
+      <description>【ソウル時事】韓国海軍は２４日、島根県竹島（韓国名・独島）の防衛訓練を２２日に行ったと明らかにした。韓国海軍は例年、２回程度同訓練を行っており、今年は８月に実施して以来。日本外務省によると、金井正彰アジア大洋州局長は在日韓国大使館の李相烈次席公使に強く抗議した。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122400733&amp;g=int</guid>
+      <pubDate>Thu, 24 Dec 2026 06:27:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>台湾東沖で活動再開 日比に対抗―中国海事局</title>
+      <link>https://www.jiji.com/jc/article?k=2026122400847&amp;g=int</link>
+      <description>【北京時事】中国国営中央テレビは２４日、交通運輸省傘下の福建海事局などが２３日に台湾東部沖で「第２回法執行活動」と救助訓練を行ったと伝えた。日本とフィリピンに対抗する狙いもあるとした。日本の安全保障関連３文書改定を受けて、台湾周辺での日比連携を警戒しているとみられ、この海域で海事当局が活動を再開した形だ。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122400847&amp;g=int</guid>
+      <pubDate>Thu, 24 Dec 2026 07:20:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>旧統一教会総裁に懲役２年４月 尹前政権に金品提供―韓国高裁</title>
+      <link>https://www.jiji.com/jc/article?k=2026122400829&amp;g=int</link>
+      <description>【ソウル時事】韓国のソウル高裁は２４日、尹錫悦前政権に金品を提供したとして、請託禁止法や政治資金法の違反罪に問われた世界平和統一家庭連合（旧統一教会）総裁の韓鶴子被告（８３）に対し、懲役２年４月（求刑１３年）の実刑判決を言い渡した。一審は懲役２年だった。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122400829&amp;g=int</guid>
+      <pubDate>Thu, 24 Dec 2026 07:28:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>土砂崩れの死者６１人に 大統領「エルニーニョが原因」―ペルー</title>
+      <link>https://www.jiji.com/jc/article?k=2026122400644&amp;g=int</link>
+      <description>【サンガバン（ペルー）ＡＦＰ時事】南米ペルー南東部サンガバンで２１日夜に発生した土砂崩れで、地元救急当局は２３日、死者が６１人に増えたと明らかにした。行方不明者も６０人に上る。同国政府はエルニーニョ現象による豪雨が土砂崩れの原因との見方を示している。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122400644&amp;g=int</guid>
+      <pubDate>Thu, 24 Dec 2026 07:38:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>英たばこ大手インペリアル、ＪＴなどの買収提案に前向き</title>
+      <link>https://www.jiji.com/jc/article?k=2026122400958&amp;g=int</link>
+      <description>【ロンドン時事】英たばこ大手インペリアル・ブランズは２４日、日本たばこ産業（ＪＴ）と米社の買収案に前向きな意向を示した。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122400958&amp;g=int</guid>
+      <pubDate>Thu, 24 Dec 2026 08:37:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
