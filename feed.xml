@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:51:47 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 04:52:46 +0000</lastBuildDate>
     <item>
       <title>「パレスチナ人への恐怖」まん延 米和平計画も、撤兵疑問視―ガザ周辺のイスラエル集落</title>
       <link>https://www.jiji.com/jc/article?k=2026122200740&amp;g=int&amp;p=20261222ax06S&amp;rel=pv</link>
@@ -22,13 +22,6 @@
       <description>トランプ氏、対キューバ作戦「差し迫っていない」 「兵器」保有なら対応も</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122300756&amp;g=int&amp;p=20261223ax04S&amp;rel=pv</guid>
       <pubDate>Wed, 23 Dec 2026 05:11:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>中国、レアアース輸出規制強化検討 米半導体規制に対抗―報道</title>
-      <link>https://www.jiji.com/jc/article?k=2026122301242&amp;g=int</link>
-      <description>【北京時事】ロイター通信は２３日、中国政府がレアアース（希土類）の輸出規制強化を検討していると報じた。全面的な輸出禁止も選択肢に入っているという。米連邦議会が人工知能（ＡＩ）向け先端半導体や半導体製造装置の対中輸出規制を強化する法案を可決したことへの対抗措置。米中貿易戦争の「休戦」期限が来年１月１０日に迫る中、ハイテク覇権を巡る米中の攻防が一段と激しさを増している。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122301242&amp;g=int</guid>
-      <pubDate>Wed, 23 Dec 2026 14:42:00 +0000</pubDate>
     </item>
     <item>
       <title>元妻に財産分与１１００億円 ＳＫ会長の「世紀の離婚」確定―韓国最高裁</title>
@@ -129,13 +122,6 @@
       <pubDate>Thu, 24 Dec 2026 23:02:00 +0000</pubDate>
     </item>
     <item>
-      <title>米中、首脳外交に限界も 半導体密輸など火種くすぶる</title>
-      <link>https://www.jiji.com/jc/article?k=2026122401047&amp;g=int</link>
-      <description>【ワシントン、北京時事】米中両国が半年間の貿易戦争「休戦」で合意した。トランプ米大統領と習近平中国国家主席は今年、首脳会談を繰り返し、信頼醸成を図った。しかし、今月中旬に行われた４度目の会談でも休戦延長の結論は出ず、首脳外交の限界も露呈。何とか合意にこぎ着けたものの、米半導体大手エヌビディアを巡って、中国のスパイ疑惑や先端半導体の密輸問題といった火種が依然くすぶっている。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122401047&amp;g=int</guid>
-      <pubDate>Thu, 24 Dec 2026 23:06:00 +0000</pubDate>
-    </item>
-    <item>
       <title>ＮＹ円、１６２円近辺</title>
       <link>https://www.jiji.com/jc/article?k=2026122500172&amp;g=int</link>
       <description>【ニューヨーク時事】２４日のニューヨーク外国為替市場では、翌日にクリスマス休暇を控えて薄商いとなる中、円相場は１ドル＝１６２円近辺に下落した。午後５時現在は１６１円９５銭～１６２円０５銭と、前日同時刻比１７銭の円安・ドル高。</description>
@@ -148,6 +134,13 @@
       <description>【ワシントン時事】トランプ米大統領は２４日、記者団に対し、中国に対する半導体の輸出規制を強化する包括法案に「署名する」と言明した。トランプ氏は「法案を今夜精読する」と語った。これまでは規制強化による半導体関連企業の株価急落を懸念し、慎重な姿勢だったが、一転して成立する見通しとなった。</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122500093&amp;g=int</guid>
       <pubDate>Thu, 24 Dec 2026 23:54:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>米中、首脳外交に限界も 半導体密輸など火種くすぶる</title>
+      <link>https://www.jiji.com/jc/article?k=2026122401047&amp;g=int</link>
+      <description>【ワシントン、北京時事】米中両国が半年間の貿易戦争「休戦」で合意した。トランプ米大統領と習近平中国国家主席は今年、首脳会談を繰り返し、信頼醸成を図った。しかし、今月中旬に行われた４度目の会談でも休戦延長の結論は出ず、首脳外交の限界も露呈。何とか合意にこぎ着けたものの、米半導体大手エヌビディアを巡って、中国のスパイ疑惑や先端半導体の密輸問題といった火種が依然くすぶっている。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122401047&amp;g=int</guid>
+      <pubDate>Fri, 25 Dec 2026 00:50:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
