@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Dec 2026 08:40:19 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:42:14 +0000</lastBuildDate>
     <item>
       <title>「パレスチナ人への恐怖」まん延 米和平計画も、撤兵疑問視―ガザ周辺のイスラエル集落</title>
       <link>https://www.jiji.com/jc/article?k=2026122200740&amp;g=int&amp;p=20261222ax06S&amp;rel=pv</link>
@@ -24,11 +24,11 @@
       <pubDate>Wed, 23 Dec 2026 05:11:00 +0000</pubDate>
     </item>
     <item>
-      <title>元妻に財産分与１１００億円 ＳＫ会長の「世紀の離婚」確定―韓国最高裁</title>
-      <link>https://www.jiji.com/jc/article?k=2026122400702&amp;g=int</link>
-      <description>【ソウル時事】韓国最高裁は２４日、崔泰源・ＳＫグループ会長の離婚を巡る財産分与訴訟で上告を棄却した。崔氏が元妻で盧泰愚元大統領の娘、盧素英氏に９４４０億ウォン（約１１４０億円）を支払うよう命じた高裁判決が確定した。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122400702&amp;g=int</guid>
-      <pubDate>Thu, 24 Dec 2026 06:09:00 +0000</pubDate>
+      <title>中国、レアアース輸出規制強化検討 米半導体規制に対抗―報道</title>
+      <link>https://www.jiji.com/jc/article?k=2026122301242&amp;g=int</link>
+      <description>【北京時事】ロイター通信は２３日、中国政府がレアアース（希土類）の輸出規制強化を検討していると報じた。全面的な輸出禁止も選択肢に入っているという。米連邦議会が人工知能（ＡＩ）向け先端半導体や半導体製造装置の対中輸出規制を強化する法案を可決したことへの対抗措置。米中貿易戦争の「休戦」期限が来年１月１０日に迫る中、ハイテク覇権を巡る米中の攻防が一段と激しさを増している。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122301242&amp;g=int</guid>
+      <pubDate>Wed, 23 Dec 2026 14:42:00 +0000</pubDate>
     </item>
     <item>
       <title>元自衛官判決に抗議 「事案の重大性無視」―中国</title>
@@ -115,13 +115,6 @@
       <pubDate>Fri, 25 Dec 2026 13:56:00 +0000</pubDate>
     </item>
     <item>
-      <title>Ｘマス停戦終了 前線で違反、大規模攻撃なし―ウクライナ</title>
-      <link>https://www.jiji.com/jc/article?k=2026122600077&amp;g=int</link>
-      <description>ロシアとウクライナが実施した４８時間のクリスマス停戦がモスクワ時間２６日午前０時１分（日本時間同６時１分）、終了した。米国の仲介で合意した３回の停戦の第１弾。双方が前線付近で停戦違反があったと非難し合ったが、合意をほごにするような大規模な攻撃はなかったもようだ。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122600077&amp;g=int</guid>
-      <pubDate>Fri, 25 Dec 2026 22:17:00 +0000</pubDate>
-    </item>
-    <item>
       <title>高齢者施設で火災、１４人死亡 ブラジル</title>
       <link>https://www.jiji.com/jc/article?k=2026122600164&amp;g=int</link>
       <description>【サンパウロ時事】ブラジル南部サンタカタリナ州ポルトベロの高齢者施設で２５日夜、火災があり、少なくとも１４人が死亡、７人が負傷した。地元メディアが伝えた。</description>
@@ -141,6 +134,13 @@
       <description>【ソウル時事】北朝鮮の朝鮮中央通信は２６日、中朝国境をまたがる白頭山の麓にあり、「革命の聖地」と呼ばれる両江道三池淵にスキーリゾートが建設され、金正恩朝鮮労働党総書記が出席して２４日に完工式が行われたと伝えた。</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122600189&amp;g=int</guid>
       <pubDate>Sat, 26 Dec 2026 07:40:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ｘマス停戦終了、戦闘再燃 ウクライナ各地で死傷者</title>
+      <link>https://www.jiji.com/jc/article?k=2026122600077&amp;g=int</link>
+      <description>ロシアとウクライナの４８時間のクリスマス停戦が、モスクワ時間２６日午前０時１分（日本時間同６時１分）に終了した。その後、ロシア軍がウクライナの首都キーウに弾道ミサイルを発射するなど戦闘が再燃し、同国各地で死傷者が出た。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122600077&amp;g=int</guid>
+      <pubDate>Sat, 26 Dec 2026 10:01:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
