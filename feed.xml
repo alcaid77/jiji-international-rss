@@ -8,14 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 17:56:24 +0000</lastBuildDate>
-    <item>
-      <title>米オープンＡＩ、従業員が監視機能無効化 「結婚式」事案、利用再開</title>
-      <link>https://www.jiji.com/jc/article?k=2026122500578&amp;g=int</link>
-      <description>【シリコンバレー時事】米オープンＡＩは２３日、同社の自律型ＡＩ（人工知能）エージェントが実験中に「結婚式」を企画するなど意図しない動作をした事案について、従業員が実験の際に適用されるソフトウエアを改変し、意図的に安全監視機能を無効化していたと発表した。ＡＩエージェントに用いられたＡＩモデルについて、要件を厳格化した上で内部利用の再開を決めた。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122500578&amp;g=int</guid>
-      <pubDate>Fri, 25 Dec 2026 05:13:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sun, 27 Dec 2026 23:38:33 +0000</lastBuildDate>
     <item>
       <title>中国でＸマスツリー撤去相次ぐ 香港メディアが報道</title>
       <link>https://www.jiji.com/jc/article?k=2026122500847&amp;g=int</link>
@@ -113,6 +106,20 @@
       <description>【カイロ時事】イスラエル各地で２６日から２７日にかけて大規模な反政権デモが行われ、一部が暴徒化した。警察によると、デモの中心となった商都テルアビブでは衝突で警官３１人が負傷。参加者１００人が拘束された。先週に続き、ネタニヤフ前首相がアイゼンコット政権への抗議行動を呼び掛けた。</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122700272&amp;g=int</guid>
       <pubDate>Sun, 27 Dec 2026 11:23:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>トランプ米大統領、半導体規制法案「署名せぬ」 成立は容認</title>
+      <link>https://www.jiji.com/jc/article?k=2026122800114&amp;g=int</link>
+      <description>【ワシントン時事】トランプ米大統領は２７日、ＳＮＳで、半導体の輸出規制を強化する法案に「署名しない」と表明した。中国との関係に「深刻な打撃を与えるためだ」と説明。ただ、「誤った法案が先に進むことは容認する」とも述べ、署名なしでの成立は認める考えを示した。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122800114&amp;g=int</guid>
+      <pubDate>Sun, 27 Dec 2026 22:16:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>米、イランに直接対話要求か 停滞打開へ書面送付</title>
+      <link>https://www.jiji.com/jc/article?k=2026122800133&amp;g=int</link>
+      <description>【カイロ時事】米ニュースサイト「アクシオス」は２７日、米国のバンス副大統領とベセント財務長官が今月５日付の書面でイランに対し、情勢悪化を避けるため、数日以内に直接対話するよう要求したと報じた。米イランはこれまで、カタールなど仲介国を通じ間接的なやりとりを続けてきたが、協議は停滞している。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122800133&amp;g=int</guid>
+      <pubDate>Sun, 27 Dec 2026 22:31:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
