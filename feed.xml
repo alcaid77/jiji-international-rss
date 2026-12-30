@@ -8,20 +8,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 30 Dec 2026 15:56:18 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:57:39 +0000</lastBuildDate>
+    <item>
+      <title>トランプ氏「台湾は中国の一部」 議員宛てメッセージで</title>
+      <link>https://www.jiji.com/jc/article?k=2026122800620&amp;g=int</link>
+      <description>【ワシントン時事】複数の米メディアは２７日、ホワイトハウス当局者が最近、トランプ大統領の代理として議員らに送ったテキストメッセージに、台湾を「中国の一部」とする趣旨の発言が含まれていたと報じた。台湾を「中国の不可分の一部」と見なす中国の主張に異を唱えない一方、支持はしない歴代米政権の方針を逸脱した格好だ。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122800620&amp;g=int</guid>
+      <pubDate>Mon, 28 Dec 2026 06:36:00 +0000</pubDate>
+    </item>
     <item>
       <title>米がキューバ攻撃 無人機、ミサイル計画排除―指導部交代で圧力強化</title>
       <link>https://www.jiji.com/jc/article?k=2026122800675&amp;g=int&amp;p=20261228ax12S&amp;rel=pv</link>
       <description>米がキューバ攻撃 無人機、ミサイル計画排除―指導部交代で圧力強化</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122800675&amp;g=int&amp;p=20261228ax12S&amp;rel=pv</guid>
       <pubDate>Mon, 28 Dec 2026 15:04:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>キューバ攻撃阻止、決議案提出へ 米民主、新議会で政権追及</title>
-      <link>https://www.jiji.com/jc/article?k=2026122900549&amp;g=int</link>
-      <description>【ワシントン時事】米野党民主党は２８日、トランプ政権によるキューバ攻撃に対し、来年１月に始まる新議会でさらなる軍事行動を阻止するための決議案を提出する方針を示した。新議会では上下両院の多数派を握ることから、ヘグセス国防長官らに議会で証言を要求するなど、政権への追及を強める構えだ。党内からはトランプ大統領の弾劾を求める声も上がった。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122900549&amp;g=int</guid>
-      <pubDate>Tue, 29 Dec 2026 05:36:00 +0000</pubDate>
     </item>
     <item>
       <title>「直接の脅威」、トランプ氏が作戦正当化 キューバは断交表明、譲歩否定</title>
@@ -31,53 +31,11 @@
       <pubDate>Tue, 29 Dec 2026 09:04:00 +0000</pubDate>
     </item>
     <item>
-      <title>ＮＹ円、１６２円台後半</title>
-      <link>https://www.jiji.com/jc/article?k=2026123000219&amp;g=int</link>
-      <description>【ニューヨーク時事】２９日のニューヨーク外国為替市場では、米国によるキューバ攻撃を背景とした「有事のドル買い」が一服する中、円相場は１ドル＝１６２円台後半で小動きとなった。午後５時現在は１６２円７１～８１銭と、前日同時刻比０１銭の小幅な円安・ドル高。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026123000219&amp;g=int</guid>
-      <pubDate>Tue, 29 Dec 2026 22:31:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>米、キューバ攻撃を正当化 緊急会合、「国際法違反」と非難集中―国連安保理</title>
-      <link>https://www.jiji.com/jc/article?k=2026123000155&amp;g=int</link>
-      <description>【ニューヨーク時事】国連安全保障理事会は２９日、米国による２８日のキューバ攻撃を受けて緊急会合を開いた。ウォルツ米国連大使はキューバが無人機を開発していたと攻撃を正当化したが、関係国として出席したキューバや他の理事国などからは「国際法違反」だとの非難が相次いだ。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026123000155&amp;g=int</guid>
-      <pubDate>Tue, 29 Dec 2026 22:39:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ＡＩ「ジェミニ」のコード流出 サイバー攻撃で―米グーグル</title>
-      <link>https://www.jiji.com/jc/article?k=2026123000340&amp;g=int</link>
-      <description>【シリコンバレー時事】米グーグルは２９日、テスト環境がサイバー攻撃を受けたことで、同社が開発する人工知能（ＡＩ）「ジェミニ」の一部モデルのコードが外部に流出したと発表した。攻撃者のアクセスを遮断し、法執行機関と協力し調査を進めているという。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026123000340&amp;g=int</guid>
-      <pubDate>Wed, 30 Dec 2026 01:12:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>米経済、強まるＡＩ依存 投資失速なら打撃に―規制リスクも</title>
-      <link>https://www.jiji.com/jc/article?k=2026122900539&amp;g=int</link>
-      <description>【ニューヨーク時事】米経済の人工知能（ＡＩ）への依存が強まっている。巨大ＩＴ企業による設備投資が需要を底上げし、ＡＩ関連企業の株価上昇も個人消費を下支えしてきた。ただ、１１月の中間選挙を受け、データセンター建設などへの規制が強化されるリスクが台頭。設備投資の失速につながれば、成長に打撃を与えかねない。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122900539&amp;g=int</guid>
-      <pubDate>Wed, 30 Dec 2026 02:38:00 +0000</pubDate>
-    </item>
-    <item>
       <title>米経済、強まるＡＩ依存 投資失速なら打撃に―規制リスクも</title>
       <link>https://www.jiji.com/jc/article?k=2026122900539&amp;g=int&amp;p=20261229ax11S&amp;rel=pv</link>
       <description>米経済、強まるＡＩ依存 投資失速なら打撃に―規制リスクも</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026122900539&amp;g=int&amp;p=20261229ax11S&amp;rel=pv</guid>
       <pubDate>Wed, 30 Dec 2026 02:38:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>トランプ氏、「忍耐に限り」と警告 米国務長官、キューバ元議長孫と接触</title>
-      <link>https://www.jiji.com/jc/article?k=2026123000266&amp;g=int</link>
-      <description>【ワシントン時事】トランプ米大統領は２９日、前日に軍事作戦を行ったキューバに対し、「米国の忍耐には限りがある」と警告した。求めてきた政治・経済面での抜本的な改革を実施するよう迫った形だ。南部フロリダ州の邸宅「マールアラーゴ」で開いた米国と中南米の対麻薬カルテル有志連合「米州の盾」の首脳会合で述べた。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026123000266&amp;g=int</guid>
-      <pubDate>Wed, 30 Dec 2026 02:58:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>北朝鮮の暗号資産窃取、過去最高額に 「外貨調達の核心的手段」―韓国情報機関</title>
-      <link>https://www.jiji.com/jc/article?k=2026123000559&amp;g=int</link>
-      <description>【ソウル時事】韓国情報機関、国家情報院（国情院）は２９日、北朝鮮のサイバー集団による２０２６年の暗号資産（仮想通貨）窃取額が計９．３兆ウォン（約１兆１０００億円）規模に上り、過去最高を記録したと発表した。北朝鮮が「国際的な制裁を迂回（うかい）して外貨を調達する核心的手段としてハッキングを悪用している」と指摘している。</description>
-      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026123000559&amp;g=int</guid>
-      <pubDate>Wed, 30 Dec 2026 05:19:00 +0000</pubDate>
     </item>
     <item>
       <title>金正恩氏、日本は「最も重大な脅威」 米軍のキューバ攻撃「一線越えた」</title>
@@ -141,6 +99,48 @@
       <description>【ワシントン時事】トランプ米大統領は３０日、ロシアのプーチン大統領と電話会談し、ウクライナ紛争について話したと明らかにした。自身のＳＮＳに投稿した。</description>
       <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026123000851&amp;g=int</guid>
       <pubDate>Wed, 30 Dec 2026 14:20:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>追加利上げ適切 米ＦＲＢ会合要旨</title>
+      <link>https://www.jiji.com/jc/article?k=2026123100103&amp;g=int</link>
+      <description>【ワシントン時事】米連邦準備制度理事会（ＦＲＢ）は３０日、１２月８、９両日に開いた連邦公開市場委員会（ＦＯＭＣ）の議事要旨を公表した。ＦＯＭＣ参加者のうち、「ほとんど全員」が追加利上げは適切になる可能性があると言及。また、参加者２人がインフレ鈍化が進まなければ、０．２５％幅を上回る利上げが必要だと指摘した。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026123100103&amp;g=int</guid>
+      <pubDate>Wed, 30 Dec 2026 19:29:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>富裕客は「正気と思えない」 トップの侮辱発言が波紋―グッチ親会社</title>
+      <link>https://www.jiji.com/jc/article?k=2026123100116&amp;g=int</link>
+      <description>【ロンドン時事】イタリア高級ブランド、グッチの親会社トップによる上得意客を侮辱したとされる発言が波紋を広げている。高額品を買い続けるのは「正気ではない」と軽口をたたいた社内会議の映像が流出。３０日に謝罪に追い込まれたが、顧客離れを招けば経営再建に響きかねない。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026123100116&amp;g=int</guid>
+      <pubDate>Wed, 30 Dec 2026 20:17:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ウクライナで新年停戦 捕虜７００人交換</title>
+      <link>https://www.jiji.com/jc/article?k=2026123100132&amp;g=int</link>
+      <description>ロシアとウクライナはモスクワ時間３１日午前０時１分（日本時間同６時１分）、年末年始に合わせた４８時間の停戦に入った。米国の仲介で合意した停戦の第２弾。クリスマスに合わせて行われた第１弾では、双方が停戦違反を非難し合ったが、崩壊には至らなかった。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026123100132&amp;g=int</guid>
+      <pubDate>Wed, 30 Dec 2026 21:16:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>米ロ首脳、キューバ情勢協議 プーチン氏、攻撃への「見解」表明</title>
+      <link>https://www.jiji.com/jc/article?k=2026123100115&amp;g=int</link>
+      <description>【ワシントン時事】トランプ米大統領は３０日、ロシアのプーチン大統領と電話会談したとＳＮＳで明らかにした。ロシアのウシャコフ大統領補佐官によると、両首脳はキューバ情勢を協議。プーチン氏は米国のキューバ攻撃に対する自身の見解を表明した。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026123100115&amp;g=int</guid>
+      <pubDate>Wed, 30 Dec 2026 21:25:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ＮＹ株、４９３ドル安 ３日続落、ハイテク売り</title>
+      <link>https://www.jiji.com/jc/article?k=2026123100136&amp;g=int</link>
+      <description>【ニューヨーク時事】３０日のニューヨーク株式相場はハイテク株など幅広い銘柄が売られ、３日続落した。優良株で構成するダウ工業株３０種平均は前日終値比４９３．４３ドル安の４万９９６２．５１ドルで終了。ハイテク株中心のナスダック総合指数は２０６．５１ポイント安の２万４７２９．８２で引けた。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026123100136&amp;g=int</guid>
+      <pubDate>Wed, 30 Dec 2026 21:28:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>米スペースＸが「蒸留」 アンソロＡＩを秘密裏に―報道</title>
+      <link>https://www.jiji.com/jc/article?k=2026123100153&amp;g=int</link>
+      <description>【ニューヨーク時事】米紙ニューヨーク・タイムズは３０日、関係者の話として、米宇宙・人工知能（ＡＩ）企業スペースＸの従業員が同社のＡＩ「Ｇｒｏｋ（グロック）」の開発で、米アンソロピックのＡＩモデルをひそかに「蒸留」していたと報じた。事態を把握したアンソロ社が抗議し、スペースＸは従業員のＡＩへのアクセスを一時遮断したという。</description>
+      <guid isPermaLink="false">https://www.jiji.com/jc/article?k=2026123100153&amp;g=int</guid>
+      <pubDate>Wed, 30 Dec 2026 21:51:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
